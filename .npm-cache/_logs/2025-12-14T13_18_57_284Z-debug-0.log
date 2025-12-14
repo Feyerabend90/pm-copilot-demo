@@ -1,0 +1,1669 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@10.9.2
+2 info using node@v22.14.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/rodrigo/Documents/PM Copilot prototype/.npmrc
+5 silly config load:file:/Users/rodrigo/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install zustand @google/generative-ai react-markdown lucide-react clsx tailwind-merge
+8 verbose argv "install" "zustand" "@google/generative-ai" "react-markdown" "lucide-react" "clsx" "tailwind-merge" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:/Users/rodrigo/Documents/PM Copilot prototype/.npm-cache/_logs/2025-12-14T13_18_57_284Z-
+10 verbose logfile /Users/rodrigo/Documents/PM Copilot prototype/.npm-cache/_logs/2025-12-14T13_18_57_284Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest zustand@*
+15 silly packumentCache full:https://registry.npmjs.org/zustand cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/zustand 199ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/zustand set size:undefined disposed:false
+18 silly fetch manifest @types/react@^19
+19 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+20 http cache https://registry.npmjs.org/@types%2freact 7ms (cache hit)
+21 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:2541992 disposed:false
+22 silly fetch manifest immer@>=9.0.6
+23 silly packumentCache full:https://registry.npmjs.org/immer cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/immer 74ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/immer set size:undefined disposed:false
+26 silly fetch manifest react@19.2.1
+27 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+28 http cache https://registry.npmjs.org/react 9ms (cache hit)
+29 silly packumentCache full:https://registry.npmjs.org/react set size:6346811 disposed:false
+30 silly fetch manifest use-sync-external-store@>=1.2.0
+31 silly packumentCache full:https://registry.npmjs.org/use-sync-external-store cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/use-sync-external-store 172ms (cache miss)
+33 silly packumentCache full:https://registry.npmjs.org/use-sync-external-store set size:undefined disposed:false
+34 silly fetch manifest @google/generative-ai@*
+35 silly packumentCache full:https://registry.npmjs.org/@google%2fgenerative-ai cache-miss
+36 http fetch GET 200 https://registry.npmjs.org/@google%2fgenerative-ai 99ms (cache miss)
+37 silly packumentCache full:https://registry.npmjs.org/@google%2fgenerative-ai set size:undefined disposed:false
+38 silly fetch manifest react-markdown@*
+39 silly packumentCache full:https://registry.npmjs.org/react-markdown cache-miss
+40 http fetch GET 200 https://registry.npmjs.org/react-markdown 105ms (cache miss)
+41 silly packumentCache full:https://registry.npmjs.org/react-markdown set size:undefined disposed:false
+42 silly fetch manifest lucide-react@*
+43 silly packumentCache full:https://registry.npmjs.org/lucide-react cache-miss
+44 http fetch GET 200 https://registry.npmjs.org/lucide-react 72ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/lucide-react set size:undefined disposed:false
+46 silly fetch manifest clsx@*
+47 silly packumentCache full:https://registry.npmjs.org/clsx cache-miss
+48 http fetch GET 200 https://registry.npmjs.org/clsx 51ms (cache miss)
+49 silly packumentCache full:https://registry.npmjs.org/clsx set size:undefined disposed:false
+50 silly fetch manifest tailwind-merge@*
+51 silly packumentCache full:https://registry.npmjs.org/tailwind-merge cache-miss
+52 http fetch GET 200 https://registry.npmjs.org/tailwind-merge 136ms (cache miss)
+53 silly packumentCache full:https://registry.npmjs.org/tailwind-merge set size:undefined disposed:false
+54 silly placeDep ROOT @google/generative-ai@0.24.1 OK for: pm-copilot@0.1.0 want: *
+55 silly placeDep ROOT clsx@2.1.1 OK for: pm-copilot@0.1.0 want: *
+56 silly placeDep ROOT lucide-react@0.561.0 OK for: pm-copilot@0.1.0 want: *
+57 silly placeDep ROOT react-markdown@10.1.0 OK for: pm-copilot@0.1.0 want: *
+58 silly placeDep ROOT tailwind-merge@3.4.0 OK for: pm-copilot@0.1.0 want: *
+59 silly placeDep ROOT zustand@5.0.9 OK for: pm-copilot@0.1.0 want: *
+60 silly fetch manifest @types/hast@^3.0.0
+61 silly packumentCache full:https://registry.npmjs.org/@types%2fhast cache-miss
+62 silly fetch manifest @types/mdast@^4.0.0
+63 silly packumentCache full:https://registry.npmjs.org/@types%2fmdast cache-miss
+64 silly fetch manifest devlop@^1.0.0
+65 silly packumentCache full:https://registry.npmjs.org/devlop cache-miss
+66 silly fetch manifest hast-util-to-jsx-runtime@^2.0.0
+67 silly packumentCache full:https://registry.npmjs.org/hast-util-to-jsx-runtime cache-miss
+68 silly fetch manifest html-url-attributes@^3.0.0
+69 silly packumentCache full:https://registry.npmjs.org/html-url-attributes cache-miss
+70 silly fetch manifest mdast-util-to-hast@^13.0.0
+71 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-hast cache-miss
+72 silly fetch manifest remark-parse@^11.0.0
+73 silly packumentCache full:https://registry.npmjs.org/remark-parse cache-miss
+74 silly fetch manifest remark-rehype@^11.0.0
+75 silly packumentCache full:https://registry.npmjs.org/remark-rehype cache-miss
+76 silly fetch manifest unified@^11.0.0
+77 silly packumentCache full:https://registry.npmjs.org/unified cache-miss
+78 http fetch GET 200 https://registry.npmjs.org/@types%2fhast 84ms (cache miss)
+79 silly packumentCache full:https://registry.npmjs.org/@types%2fhast set size:undefined disposed:false
+80 silly fetch manifest unist-util-visit@^5.0.0
+81 silly packumentCache full:https://registry.npmjs.org/unist-util-visit cache-miss
+82 http fetch GET 200 https://registry.npmjs.org/hast-util-to-jsx-runtime 97ms (cache miss)
+83 silly packumentCache full:https://registry.npmjs.org/hast-util-to-jsx-runtime set size:undefined disposed:false
+84 silly fetch manifest vfile@^6.0.0
+85 silly packumentCache full:https://registry.npmjs.org/vfile cache-miss
+86 http fetch GET 200 https://registry.npmjs.org/@types%2fmdast 111ms (cache miss)
+87 silly packumentCache full:https://registry.npmjs.org/@types%2fmdast set size:undefined disposed:false
+88 http fetch GET 200 https://registry.npmjs.org/mdast-util-to-hast 117ms (cache miss)
+89 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-hast set size:undefined disposed:false
+90 http fetch GET 200 https://registry.npmjs.org/remark-parse 121ms (cache miss)
+91 silly packumentCache full:https://registry.npmjs.org/remark-parse set size:undefined disposed:false
+92 http fetch GET 200 https://registry.npmjs.org/remark-rehype 124ms (cache miss)
+93 silly packumentCache full:https://registry.npmjs.org/remark-rehype set size:undefined disposed:false
+94 http fetch GET 200 https://registry.npmjs.org/unist-util-visit 48ms (cache miss)
+95 silly packumentCache full:https://registry.npmjs.org/unist-util-visit set size:undefined disposed:false
+96 http fetch GET 200 https://registry.npmjs.org/devlop 135ms (cache miss)
+97 silly packumentCache full:https://registry.npmjs.org/devlop set size:undefined disposed:false
+98 http fetch GET 200 https://registry.npmjs.org/unified 137ms (cache miss)
+99 silly packumentCache full:https://registry.npmjs.org/unified set size:undefined disposed:false
+100 http fetch GET 200 https://registry.npmjs.org/html-url-attributes 140ms (cache miss)
+101 silly packumentCache full:https://registry.npmjs.org/html-url-attributes set size:undefined disposed:false
+102 http fetch GET 200 https://registry.npmjs.org/vfile 44ms (cache miss)
+103 silly packumentCache full:https://registry.npmjs.org/vfile set size:undefined disposed:false
+104 silly placeDep ROOT @types/hast@3.0.4 OK for: react-markdown@10.1.0 want: ^3.0.0
+105 silly placeDep ROOT @types/mdast@4.0.4 OK for: react-markdown@10.1.0 want: ^4.0.0
+106 silly placeDep ROOT devlop@1.1.0 OK for: react-markdown@10.1.0 want: ^1.0.0
+107 silly placeDep ROOT hast-util-to-jsx-runtime@2.3.6 OK for: react-markdown@10.1.0 want: ^2.0.0
+108 silly placeDep ROOT html-url-attributes@3.0.1 OK for: react-markdown@10.1.0 want: ^3.0.0
+109 silly placeDep ROOT mdast-util-to-hast@13.2.1 OK for: react-markdown@10.1.0 want: ^13.0.0
+110 silly placeDep ROOT remark-parse@11.0.0 OK for: react-markdown@10.1.0 want: ^11.0.0
+111 silly placeDep ROOT remark-rehype@11.1.2 OK for: react-markdown@10.1.0 want: ^11.0.0
+112 silly placeDep ROOT unified@11.0.5 OK for: react-markdown@10.1.0 want: ^11.0.0
+113 silly placeDep ROOT unist-util-visit@5.0.0 OK for: react-markdown@10.1.0 want: ^5.0.0
+114 silly placeDep ROOT vfile@6.0.3 OK for: react-markdown@10.1.0 want: ^6.0.0
+115 silly fetch manifest @types/unist@*
+116 silly packumentCache full:https://registry.npmjs.org/@types%2funist cache-miss
+117 silly fetch manifest @types/unist@*
+118 silly packumentCache full:https://registry.npmjs.org/@types%2funist cache-miss
+119 silly fetch manifest dequal@^2.0.0
+120 silly packumentCache full:https://registry.npmjs.org/dequal cache-miss
+121 silly fetch manifest @types/unist@^3.0.0
+122 silly packumentCache full:https://registry.npmjs.org/@types%2funist cache-miss
+123 silly fetch manifest comma-separated-tokens@^2.0.0
+124 silly packumentCache full:https://registry.npmjs.org/comma-separated-tokens cache-miss
+125 silly fetch manifest estree-util-is-identifier-name@^3.0.0
+126 silly packumentCache full:https://registry.npmjs.org/estree-util-is-identifier-name cache-miss
+127 silly fetch manifest hast-util-whitespace@^3.0.0
+128 silly packumentCache full:https://registry.npmjs.org/hast-util-whitespace cache-miss
+129 silly fetch manifest mdast-util-mdx-expression@^2.0.0
+130 silly packumentCache full:https://registry.npmjs.org/mdast-util-mdx-expression cache-miss
+131 silly fetch manifest mdast-util-mdx-jsx@^3.0.0
+132 silly packumentCache full:https://registry.npmjs.org/mdast-util-mdx-jsx cache-miss
+133 http fetch GET 200 https://registry.npmjs.org/dequal 43ms (cache miss)
+134 silly packumentCache full:https://registry.npmjs.org/dequal set size:undefined disposed:false
+135 silly fetch manifest mdast-util-mdxjs-esm@^2.0.0
+136 silly packumentCache full:https://registry.npmjs.org/mdast-util-mdxjs-esm cache-miss
+137 http fetch GET 200 https://registry.npmjs.org/mdast-util-mdx-jsx 44ms (cache miss)
+138 silly packumentCache full:https://registry.npmjs.org/mdast-util-mdx-jsx set size:undefined disposed:false
+139 silly fetch manifest property-information@^7.0.0
+140 silly packumentCache full:https://registry.npmjs.org/property-information cache-miss
+141 http fetch GET 200 https://registry.npmjs.org/hast-util-whitespace 46ms (cache miss)
+142 silly packumentCache full:https://registry.npmjs.org/hast-util-whitespace set size:undefined disposed:false
+143 silly fetch manifest space-separated-tokens@^2.0.0
+144 silly packumentCache full:https://registry.npmjs.org/space-separated-tokens cache-miss
+145 http fetch GET 200 https://registry.npmjs.org/estree-util-is-identifier-name 52ms (cache miss)
+146 silly packumentCache full:https://registry.npmjs.org/estree-util-is-identifier-name set size:undefined disposed:false
+147 silly fetch manifest style-to-js@^1.0.0
+148 silly packumentCache full:https://registry.npmjs.org/style-to-js cache-miss
+149 http fetch GET 200 https://registry.npmjs.org/@types%2funist 53ms (cache miss)
+150 silly packumentCache full:https://registry.npmjs.org/@types%2funist set size:undefined disposed:false
+151 silly fetch manifest unist-util-position@^5.0.0
+152 silly packumentCache full:https://registry.npmjs.org/unist-util-position cache-miss
+153 http fetch GET 200 https://registry.npmjs.org/@types%2funist 55ms (cache miss)
+154 silly packumentCache full:https://registry.npmjs.org/@types%2funist set size:undefined disposed:false
+155 silly fetch manifest vfile-message@^4.0.0
+156 silly packumentCache full:https://registry.npmjs.org/vfile-message cache-miss
+157 http fetch GET 200 https://registry.npmjs.org/@types%2funist 57ms (cache miss)
+158 silly packumentCache full:https://registry.npmjs.org/@types%2funist set size:undefined disposed:false
+159 silly fetch manifest @ungap/structured-clone@^1.0.0
+160 silly packumentCache full:https://registry.npmjs.org/@ungap%2fstructured-clone cache-miss
+161 http fetch GET 200 https://registry.npmjs.org/mdast-util-mdxjs-esm 37ms (cache miss)
+162 silly packumentCache full:https://registry.npmjs.org/mdast-util-mdxjs-esm set size:undefined disposed:false
+163 silly fetch manifest micromark-util-sanitize-uri@^2.0.0
+164 silly packumentCache full:https://registry.npmjs.org/micromark-util-sanitize-uri cache-miss
+165 http fetch GET 200 https://registry.npmjs.org/space-separated-tokens 44ms (cache miss)
+166 silly packumentCache full:https://registry.npmjs.org/space-separated-tokens set size:undefined disposed:false
+167 silly fetch manifest trim-lines@^3.0.0
+168 silly packumentCache full:https://registry.npmjs.org/trim-lines cache-miss
+169 http fetch GET 200 https://registry.npmjs.org/vfile-message 38ms (cache miss)
+170 silly packumentCache full:https://registry.npmjs.org/vfile-message set size:undefined disposed:false
+171 silly fetch manifest unist-util-position@^5.0.0
+172 silly packumentCache full:https://registry.npmjs.org/unist-util-position cache-miss
+173 http fetch GET 200 https://registry.npmjs.org/unist-util-position 47ms (cache miss)
+174 silly packumentCache full:https://registry.npmjs.org/unist-util-position set size:undefined disposed:false
+175 silly fetch manifest mdast-util-from-markdown@^2.0.0
+176 silly packumentCache full:https://registry.npmjs.org/mdast-util-from-markdown cache-miss
+177 http fetch GET 200 https://registry.npmjs.org/property-information 56ms (cache miss)
+178 silly packumentCache full:https://registry.npmjs.org/property-information set size:undefined disposed:false
+179 silly fetch manifest micromark-util-types@^2.0.0
+180 silly packumentCache full:https://registry.npmjs.org/micromark-util-types cache-miss
+181 http fetch GET 200 https://registry.npmjs.org/style-to-js 52ms (cache miss)
+182 silly packumentCache full:https://registry.npmjs.org/style-to-js set size:undefined disposed:false
+183 silly fetch manifest bail@^2.0.0
+184 silly packumentCache full:https://registry.npmjs.org/bail cache-miss
+185 http fetch GET 200 https://registry.npmjs.org/@ungap%2fstructured-clone 59ms (cache miss)
+186 silly packumentCache full:https://registry.npmjs.org/@ungap%2fstructured-clone set size:undefined disposed:false
+187 silly fetch manifest extend@^3.0.0
+188 silly packumentCache full:https://registry.npmjs.org/extend cache-miss
+189 http fetch GET 200 https://registry.npmjs.org/micromark-util-sanitize-uri 44ms (cache miss)
+190 silly packumentCache full:https://registry.npmjs.org/micromark-util-sanitize-uri set size:undefined disposed:false
+191 silly fetch manifest is-plain-obj@^4.0.0
+192 silly packumentCache full:https://registry.npmjs.org/is-plain-obj cache-miss
+193 http fetch GET 200 https://registry.npmjs.org/trim-lines 41ms (cache miss)
+194 silly packumentCache full:https://registry.npmjs.org/trim-lines set size:undefined disposed:false
+195 silly fetch manifest trough@^2.0.0
+196 silly packumentCache full:https://registry.npmjs.org/trough cache-miss
+197 http fetch GET 200 https://registry.npmjs.org/unist-util-position 39ms (cache miss)
+198 silly packumentCache full:https://registry.npmjs.org/unist-util-position set size:undefined disposed:false
+199 silly fetch manifest unist-util-is@^6.0.0
+200 silly packumentCache full:https://registry.npmjs.org/unist-util-is cache-miss
+201 http fetch GET 200 https://registry.npmjs.org/mdast-util-from-markdown 45ms (cache miss)
+202 silly packumentCache full:https://registry.npmjs.org/mdast-util-from-markdown set size:undefined disposed:false
+203 silly fetch manifest unist-util-visit-parents@^6.0.0
+204 silly packumentCache full:https://registry.npmjs.org/unist-util-visit-parents cache-miss
+205 http fetch GET 200 https://registry.npmjs.org/micromark-util-types 46ms (cache miss)
+206 silly packumentCache full:https://registry.npmjs.org/micromark-util-types set size:undefined disposed:false
+207 http fetch GET 200 https://registry.npmjs.org/bail 48ms (cache miss)
+208 silly packumentCache full:https://registry.npmjs.org/bail set size:undefined disposed:false
+209 http fetch GET 200 https://registry.npmjs.org/extend 39ms (cache miss)
+210 silly packumentCache full:https://registry.npmjs.org/extend set size:undefined disposed:false
+211 http fetch GET 200 https://registry.npmjs.org/is-plain-obj 37ms (cache miss)
+212 silly packumentCache full:https://registry.npmjs.org/is-plain-obj set size:undefined disposed:false
+213 http fetch GET 200 https://registry.npmjs.org/trough 47ms (cache miss)
+214 silly packumentCache full:https://registry.npmjs.org/trough set size:undefined disposed:false
+215 http fetch GET 200 https://registry.npmjs.org/comma-separated-tokens 181ms (cache miss)
+216 silly packumentCache full:https://registry.npmjs.org/comma-separated-tokens set size:undefined disposed:false
+217 http fetch GET 200 https://registry.npmjs.org/unist-util-visit-parents 43ms (cache miss)
+218 silly packumentCache full:https://registry.npmjs.org/unist-util-visit-parents set size:undefined disposed:false
+219 http fetch GET 200 https://registry.npmjs.org/unist-util-is 61ms (cache miss)
+220 silly packumentCache full:https://registry.npmjs.org/unist-util-is set size:undefined disposed:false
+221 http fetch GET 200 https://registry.npmjs.org/mdast-util-mdx-expression 209ms (cache miss)
+222 silly packumentCache full:https://registry.npmjs.org/mdast-util-mdx-expression set size:undefined disposed:false
+223 silly placeDep ROOT @types/unist@3.0.3 OK for: @types/hast@3.0.4 want: *
+224 silly placeDep ROOT dequal@2.0.3 OK for: devlop@1.1.0 want: ^2.0.0
+225 silly placeDep ROOT comma-separated-tokens@2.0.3 OK for: hast-util-to-jsx-runtime@2.3.6 want: ^2.0.0
+226 silly placeDep ROOT estree-util-is-identifier-name@3.0.0 OK for: hast-util-to-jsx-runtime@2.3.6 want: ^3.0.0
+227 silly placeDep ROOT hast-util-whitespace@3.0.0 OK for: hast-util-to-jsx-runtime@2.3.6 want: ^3.0.0
+228 silly placeDep ROOT mdast-util-mdx-expression@2.0.1 OK for: hast-util-to-jsx-runtime@2.3.6 want: ^2.0.0
+229 silly placeDep ROOT mdast-util-mdx-jsx@3.2.0 OK for: hast-util-to-jsx-runtime@2.3.6 want: ^3.0.0
+230 silly placeDep ROOT mdast-util-mdxjs-esm@2.0.1 OK for: hast-util-to-jsx-runtime@2.3.6 want: ^2.0.0
+231 silly placeDep ROOT property-information@7.1.0 OK for: hast-util-to-jsx-runtime@2.3.6 want: ^7.0.0
+232 silly placeDep ROOT space-separated-tokens@2.0.2 OK for: hast-util-to-jsx-runtime@2.3.6 want: ^2.0.0
+233 silly placeDep ROOT style-to-js@1.1.21 OK for: hast-util-to-jsx-runtime@2.3.6 want: ^1.0.0
+234 silly placeDep ROOT unist-util-position@5.0.0 OK for: hast-util-to-jsx-runtime@2.3.6 want: ^5.0.0
+235 silly placeDep ROOT vfile-message@4.0.3 OK for: hast-util-to-jsx-runtime@2.3.6 want: ^4.0.0
+236 silly fetch manifest @types/estree-jsx@^1.0.0
+237 silly packumentCache full:https://registry.npmjs.org/@types%2festree-jsx cache-miss
+238 silly fetch manifest mdast-util-to-markdown@^2.0.0
+239 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-markdown cache-miss
+240 silly fetch manifest @types/estree-jsx@^1.0.0
+241 silly packumentCache full:https://registry.npmjs.org/@types%2festree-jsx cache-miss
+242 silly fetch manifest ccount@^2.0.0
+243 silly packumentCache full:https://registry.npmjs.org/ccount cache-miss
+244 silly fetch manifest mdast-util-to-markdown@^2.0.0
+245 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-markdown cache-miss
+246 silly fetch manifest parse-entities@^4.0.0
+247 silly packumentCache full:https://registry.npmjs.org/parse-entities cache-miss
+248 silly fetch manifest stringify-entities@^4.0.0
+249 silly packumentCache full:https://registry.npmjs.org/stringify-entities cache-miss
+250 silly fetch manifest unist-util-stringify-position@^4.0.0
+251 silly packumentCache full:https://registry.npmjs.org/unist-util-stringify-position cache-miss
+252 silly fetch manifest @types/estree-jsx@^1.0.0
+253 silly packumentCache full:https://registry.npmjs.org/@types%2festree-jsx cache-miss
+254 http fetch GET 200 https://registry.npmjs.org/unist-util-stringify-position 40ms (cache miss)
+255 silly packumentCache full:https://registry.npmjs.org/unist-util-stringify-position set size:undefined disposed:false
+256 silly fetch manifest mdast-util-to-markdown@^2.0.0
+257 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-markdown cache-miss
+258 http fetch GET 200 https://registry.npmjs.org/ccount 45ms (cache miss)
+259 silly packumentCache full:https://registry.npmjs.org/ccount set size:undefined disposed:false
+260 silly fetch manifest style-to-object@1.0.14
+261 silly packumentCache full:https://registry.npmjs.org/style-to-object cache-miss
+262 http fetch GET 200 https://registry.npmjs.org/stringify-entities 46ms (cache miss)
+263 silly packumentCache full:https://registry.npmjs.org/stringify-entities set size:undefined disposed:false
+264 http fetch GET 200 https://registry.npmjs.org/parse-entities 49ms (cache miss)
+265 silly packumentCache full:https://registry.npmjs.org/parse-entities set size:undefined disposed:false
+266 http fetch GET 200 https://registry.npmjs.org/@types%2festree-jsx 53ms (cache miss)
+267 silly packumentCache full:https://registry.npmjs.org/@types%2festree-jsx set size:undefined disposed:false
+268 http fetch GET 200 https://registry.npmjs.org/@types%2festree-jsx 55ms (cache miss)
+269 silly packumentCache full:https://registry.npmjs.org/@types%2festree-jsx set size:undefined disposed:false
+270 http fetch GET 200 https://registry.npmjs.org/mdast-util-to-markdown 54ms (cache miss)
+271 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-markdown set size:undefined disposed:false
+272 http fetch GET 200 https://registry.npmjs.org/@types%2festree-jsx 57ms (cache miss)
+273 silly packumentCache full:https://registry.npmjs.org/@types%2festree-jsx set size:undefined disposed:false
+274 http fetch GET 200 https://registry.npmjs.org/mdast-util-to-markdown 66ms (cache miss)
+275 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-markdown set size:undefined disposed:false
+276 http fetch GET 200 https://registry.npmjs.org/mdast-util-to-markdown 43ms (cache miss)
+277 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-markdown set size:undefined disposed:false
+278 http fetch GET 200 https://registry.npmjs.org/style-to-object 46ms (cache miss)
+279 silly packumentCache full:https://registry.npmjs.org/style-to-object set size:undefined disposed:false
+280 silly placeDep ROOT @types/estree-jsx@1.0.5 OK for: mdast-util-mdx-expression@2.0.1 want: ^1.0.0
+281 silly placeDep ROOT mdast-util-from-markdown@2.0.2 OK for: mdast-util-mdx-expression@2.0.1 want: ^2.0.0
+282 silly placeDep ROOT mdast-util-to-markdown@2.1.2 OK for: mdast-util-mdx-expression@2.0.1 want: ^2.0.0
+283 silly fetch manifest decode-named-character-reference@^1.0.0
+284 silly packumentCache full:https://registry.npmjs.org/decode-named-character-reference cache-miss
+285 silly fetch manifest mdast-util-to-string@^4.0.0
+286 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-string cache-miss
+287 silly fetch manifest micromark@^4.0.0
+288 silly packumentCache full:https://registry.npmjs.org/micromark cache-miss
+289 silly fetch manifest micromark-util-decode-numeric-character-reference@^2.0.0
+290 silly packumentCache full:https://registry.npmjs.org/micromark-util-decode-numeric-character-reference cache-miss
+291 silly fetch manifest micromark-util-decode-string@^2.0.0
+292 silly packumentCache full:https://registry.npmjs.org/micromark-util-decode-string cache-miss
+293 silly fetch manifest micromark-util-normalize-identifier@^2.0.0
+294 silly packumentCache full:https://registry.npmjs.org/micromark-util-normalize-identifier cache-miss
+295 silly fetch manifest micromark-util-symbol@^2.0.0
+296 silly packumentCache full:https://registry.npmjs.org/micromark-util-symbol cache-miss
+297 silly fetch manifest longest-streak@^3.0.0
+298 silly packumentCache full:https://registry.npmjs.org/longest-streak cache-miss
+299 silly fetch manifest mdast-util-phrasing@^4.0.0
+300 silly packumentCache full:https://registry.npmjs.org/mdast-util-phrasing cache-miss
+301 http fetch GET 200 https://registry.npmjs.org/longest-streak 36ms (cache miss)
+302 silly packumentCache full:https://registry.npmjs.org/longest-streak set size:undefined disposed:false
+303 silly fetch manifest mdast-util-to-string@^4.0.0
+304 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-string cache-miss
+305 http fetch GET 200 https://registry.npmjs.org/micromark 40ms (cache miss)
+306 silly packumentCache full:https://registry.npmjs.org/micromark set size:undefined disposed:false
+307 silly fetch manifest micromark-util-classify-character@^2.0.0
+308 silly packumentCache full:https://registry.npmjs.org/micromark-util-classify-character cache-miss
+309 http fetch GET 200 https://registry.npmjs.org/decode-named-character-reference 45ms (cache miss)
+310 silly packumentCache full:https://registry.npmjs.org/decode-named-character-reference set size:undefined disposed:false
+311 silly fetch manifest micromark-util-decode-string@^2.0.0
+312 silly packumentCache full:https://registry.npmjs.org/micromark-util-decode-string cache-miss
+313 http fetch GET 200 https://registry.npmjs.org/mdast-util-phrasing 46ms (cache miss)
+314 silly packumentCache full:https://registry.npmjs.org/mdast-util-phrasing set size:undefined disposed:false
+315 silly fetch manifest zwitch@^2.0.0
+316 silly packumentCache full:https://registry.npmjs.org/zwitch cache-miss
+317 http fetch GET 200 https://registry.npmjs.org/micromark-util-decode-string 49ms (cache miss)
+318 silly packumentCache full:https://registry.npmjs.org/micromark-util-decode-string set size:undefined disposed:false
+319 http fetch GET 200 https://registry.npmjs.org/micromark-util-normalize-identifier 50ms (cache miss)
+320 silly packumentCache full:https://registry.npmjs.org/micromark-util-normalize-identifier set size:undefined disposed:false
+321 http fetch GET 200 https://registry.npmjs.org/micromark-util-symbol 50ms (cache miss)
+322 silly packumentCache full:https://registry.npmjs.org/micromark-util-symbol set size:undefined disposed:false
+323 http fetch GET 200 https://registry.npmjs.org/mdast-util-to-string 60ms (cache miss)
+324 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-string set size:undefined disposed:false
+325 http fetch GET 200 https://registry.npmjs.org/micromark-util-classify-character 37ms (cache miss)
+326 silly packumentCache full:https://registry.npmjs.org/micromark-util-classify-character set size:undefined disposed:false
+327 http fetch GET 200 https://registry.npmjs.org/mdast-util-to-string 50ms (cache miss)
+328 silly packumentCache full:https://registry.npmjs.org/mdast-util-to-string set size:undefined disposed:false
+329 http fetch GET 200 https://registry.npmjs.org/micromark-util-decode-string 44ms (cache miss)
+330 silly packumentCache full:https://registry.npmjs.org/micromark-util-decode-string set size:undefined disposed:false
+331 http fetch GET 200 https://registry.npmjs.org/zwitch 46ms (cache miss)
+332 silly packumentCache full:https://registry.npmjs.org/zwitch set size:undefined disposed:false
+333 http fetch GET 200 https://registry.npmjs.org/micromark-util-decode-numeric-character-reference 907ms (cache miss)
+334 silly packumentCache full:https://registry.npmjs.org/micromark-util-decode-numeric-character-reference set size:undefined disposed:false
+335 silly placeDep ROOT decode-named-character-reference@1.2.0 OK for: mdast-util-from-markdown@2.0.2 want: ^1.0.0
+336 silly placeDep ROOT mdast-util-to-string@4.0.0 OK for: mdast-util-from-markdown@2.0.2 want: ^4.0.0
+337 silly placeDep ROOT micromark@4.0.2 OK for: mdast-util-from-markdown@2.0.2 want: ^4.0.0
+338 silly placeDep ROOT micromark-util-decode-numeric-character-reference@2.0.2 OK for: mdast-util-from-markdown@2.0.2 want: ^2.0.0
+339 silly placeDep ROOT micromark-util-decode-string@2.0.1 OK for: mdast-util-from-markdown@2.0.2 want: ^2.0.0
+340 silly placeDep ROOT micromark-util-normalize-identifier@2.0.1 OK for: mdast-util-from-markdown@2.0.2 want: ^2.0.0
+341 silly placeDep ROOT micromark-util-symbol@2.0.1 OK for: mdast-util-from-markdown@2.0.2 want: ^2.0.0
+342 silly placeDep ROOT micromark-util-types@2.0.2 OK for: mdast-util-from-markdown@2.0.2 want: ^2.0.0
+343 silly placeDep ROOT unist-util-stringify-position@4.0.0 OK for: mdast-util-from-markdown@2.0.2 want: ^4.0.0
+344 silly fetch manifest character-entities@^2.0.0
+345 silly packumentCache full:https://registry.npmjs.org/character-entities cache-miss
+346 silly fetch manifest @types/debug@^4.0.0
+347 silly packumentCache full:https://registry.npmjs.org/@types%2fdebug cache-miss
+348 silly fetch manifest micromark-core-commonmark@^2.0.0
+349 silly packumentCache full:https://registry.npmjs.org/micromark-core-commonmark cache-miss
+350 silly fetch manifest micromark-factory-space@^2.0.0
+351 silly packumentCache full:https://registry.npmjs.org/micromark-factory-space cache-miss
+352 silly fetch manifest micromark-util-character@^2.0.0
+353 silly packumentCache full:https://registry.npmjs.org/micromark-util-character cache-miss
+354 silly fetch manifest micromark-util-chunked@^2.0.0
+355 silly packumentCache full:https://registry.npmjs.org/micromark-util-chunked cache-miss
+356 silly fetch manifest micromark-util-combine-extensions@^2.0.0
+357 silly packumentCache full:https://registry.npmjs.org/micromark-util-combine-extensions cache-miss
+358 silly fetch manifest micromark-util-encode@^2.0.0
+359 silly packumentCache full:https://registry.npmjs.org/micromark-util-encode cache-miss
+360 silly fetch manifest micromark-util-resolve-all@^2.0.0
+361 silly packumentCache full:https://registry.npmjs.org/micromark-util-resolve-all cache-miss
+362 http fetch GET 200 https://registry.npmjs.org/micromark-util-character 42ms (cache miss)
+363 silly packumentCache full:https://registry.npmjs.org/micromark-util-character set size:undefined disposed:false
+364 silly fetch manifest micromark-util-subtokenize@^2.0.0
+365 silly packumentCache full:https://registry.npmjs.org/micromark-util-subtokenize cache-miss
+366 http fetch GET 200 https://registry.npmjs.org/micromark-util-resolve-all 43ms (cache miss)
+367 silly packumentCache full:https://registry.npmjs.org/micromark-util-resolve-all set size:undefined disposed:false
+368 http fetch GET 200 https://registry.npmjs.org/micromark-util-encode 46ms (cache miss)
+369 silly packumentCache full:https://registry.npmjs.org/micromark-util-encode set size:undefined disposed:false
+370 http fetch GET 200 https://registry.npmjs.org/micromark-factory-space 48ms (cache miss)
+371 silly packumentCache full:https://registry.npmjs.org/micromark-factory-space set size:undefined disposed:false
+372 http fetch GET 200 https://registry.npmjs.org/micromark-util-chunked 48ms (cache miss)
+373 silly packumentCache full:https://registry.npmjs.org/micromark-util-chunked set size:undefined disposed:false
+374 http fetch GET 200 https://registry.npmjs.org/micromark-util-combine-extensions 52ms (cache miss)
+375 silly packumentCache full:https://registry.npmjs.org/micromark-util-combine-extensions set size:undefined disposed:false
+376 http fetch GET 200 https://registry.npmjs.org/character-entities 80ms (cache miss)
+377 silly packumentCache full:https://registry.npmjs.org/character-entities set size:undefined disposed:false
+378 http fetch GET 200 https://registry.npmjs.org/micromark-core-commonmark 80ms (cache miss)
+379 silly packumentCache full:https://registry.npmjs.org/micromark-core-commonmark set size:undefined disposed:false
+380 http fetch GET 200 https://registry.npmjs.org/micromark-util-subtokenize 42ms (cache miss)
+381 silly packumentCache full:https://registry.npmjs.org/micromark-util-subtokenize set size:undefined disposed:false
+382 http fetch GET 200 https://registry.npmjs.org/@types%2fdebug 1147ms (cache miss)
+383 silly packumentCache full:https://registry.npmjs.org/@types%2fdebug set size:undefined disposed:false
+384 silly placeDep ROOT character-entities@2.0.2 OK for: decode-named-character-reference@1.2.0 want: ^2.0.0
+385 silly placeDep ROOT ccount@2.0.1 OK for: mdast-util-mdx-jsx@3.2.0 want: ^2.0.0
+386 silly placeDep ROOT parse-entities@4.0.2 OK for: mdast-util-mdx-jsx@3.2.0 want: ^4.0.0
+387 silly placeDep ROOT stringify-entities@4.0.4 OK for: mdast-util-mdx-jsx@3.2.0 want: ^4.0.0
+388 silly fetch manifest @types/unist@^2.0.0
+389 silly packumentCache full:https://registry.npmjs.org/@types%2funist cache-miss
+390 silly fetch manifest character-entities-legacy@^3.0.0
+391 silly packumentCache full:https://registry.npmjs.org/character-entities-legacy cache-miss
+392 silly fetch manifest character-reference-invalid@^2.0.0
+393 silly packumentCache full:https://registry.npmjs.org/character-reference-invalid cache-miss
+394 silly fetch manifest is-alphanumerical@^2.0.0
+395 silly packumentCache full:https://registry.npmjs.org/is-alphanumerical cache-miss
+396 silly fetch manifest is-decimal@^2.0.0
+397 silly packumentCache full:https://registry.npmjs.org/is-decimal cache-miss
+398 silly fetch manifest is-hexadecimal@^2.0.0
+399 silly packumentCache full:https://registry.npmjs.org/is-hexadecimal cache-miss
+400 silly fetch manifest character-entities-html4@^2.0.0
+401 silly packumentCache full:https://registry.npmjs.org/character-entities-html4 cache-miss
+402 silly fetch manifest character-entities-legacy@^3.0.0
+403 silly packumentCache full:https://registry.npmjs.org/character-entities-legacy cache-miss
+404 http cache https://registry.npmjs.org/@types%2funist 7ms (cache hit)
+405 silly packumentCache full:https://registry.npmjs.org/@types%2funist set size:39215 disposed:false
+406 http fetch GET 200 https://registry.npmjs.org/is-hexadecimal 83ms (cache miss)
+407 silly packumentCache full:https://registry.npmjs.org/is-hexadecimal set size:undefined disposed:false
+408 http fetch GET 200 https://registry.npmjs.org/is-alphanumerical 84ms (cache miss)
+409 silly packumentCache full:https://registry.npmjs.org/is-alphanumerical set size:undefined disposed:false
+410 http fetch GET 200 https://registry.npmjs.org/character-reference-invalid 84ms (cache miss)
+411 silly packumentCache full:https://registry.npmjs.org/character-reference-invalid set size:undefined disposed:false
+412 http fetch GET 200 https://registry.npmjs.org/is-decimal 85ms (cache miss)
+413 silly packumentCache full:https://registry.npmjs.org/is-decimal set size:undefined disposed:false
+414 http fetch GET 200 https://registry.npmjs.org/character-entities-legacy 85ms (cache miss)
+415 silly packumentCache full:https://registry.npmjs.org/character-entities-legacy set size:undefined disposed:false
+416 http fetch GET 200 https://registry.npmjs.org/character-entities-html4 85ms (cache miss)
+417 silly packumentCache full:https://registry.npmjs.org/character-entities-html4 set size:undefined disposed:false
+418 http fetch GET 200 https://registry.npmjs.org/character-entities-legacy 86ms (cache miss)
+419 silly packumentCache full:https://registry.npmjs.org/character-entities-legacy set size:undefined disposed:false
+420 silly placeDep ROOT @ungap/structured-clone@1.3.0 OK for: mdast-util-to-hast@13.2.1 want: ^1.0.0
+421 silly placeDep ROOT micromark-util-sanitize-uri@2.0.1 OK for: mdast-util-to-hast@13.2.1 want: ^2.0.0
+422 silly placeDep ROOT trim-lines@3.0.1 OK for: mdast-util-to-hast@13.2.1 want: ^3.0.0
+423 silly placeDep ROOT longest-streak@3.1.0 OK for: mdast-util-to-markdown@2.1.2 want: ^3.0.0
+424 silly placeDep ROOT mdast-util-phrasing@4.1.0 OK for: mdast-util-to-markdown@2.1.2 want: ^4.0.0
+425 silly placeDep ROOT micromark-util-classify-character@2.0.1 OK for: mdast-util-to-markdown@2.1.2 want: ^2.0.0
+426 silly placeDep ROOT zwitch@2.0.4 OK for: mdast-util-to-markdown@2.1.2 want: ^2.0.0
+427 silly placeDep ROOT unist-util-is@6.0.1 OK for: mdast-util-phrasing@4.1.0 want: ^6.0.0
+428 silly placeDep ROOT @types/debug@4.1.12 OK for: micromark@4.0.2 want: ^4.0.0
+429 silly placeDep ROOT micromark-core-commonmark@2.0.3 OK for: micromark@4.0.2 want: ^2.0.0
+430 silly placeDep ROOT micromark-factory-space@2.0.1 OK for: micromark@4.0.2 want: ^2.0.0
+431 silly placeDep ROOT micromark-util-character@2.1.1 OK for: micromark@4.0.2 want: ^2.0.0
+432 silly placeDep ROOT micromark-util-chunked@2.0.1 OK for: micromark@4.0.2 want: ^2.0.0
+433 silly placeDep ROOT micromark-util-combine-extensions@2.0.1 OK for: micromark@4.0.2 want: ^2.0.0
+434 silly placeDep ROOT micromark-util-encode@2.0.1 OK for: micromark@4.0.2 want: ^2.0.0
+435 silly placeDep ROOT micromark-util-resolve-all@2.0.1 OK for: micromark@4.0.2 want: ^2.0.0
+436 silly placeDep ROOT micromark-util-subtokenize@2.1.0 OK for: micromark@4.0.2 want: ^2.0.0
+437 silly fetch manifest @types/ms@*
+438 silly packumentCache full:https://registry.npmjs.org/@types%2fms cache-miss
+439 silly fetch manifest micromark-factory-destination@^2.0.0
+440 silly packumentCache full:https://registry.npmjs.org/micromark-factory-destination cache-miss
+441 silly fetch manifest micromark-factory-label@^2.0.0
+442 silly packumentCache full:https://registry.npmjs.org/micromark-factory-label cache-miss
+443 silly fetch manifest micromark-factory-title@^2.0.0
+444 silly packumentCache full:https://registry.npmjs.org/micromark-factory-title cache-miss
+445 silly fetch manifest micromark-factory-whitespace@^2.0.0
+446 silly packumentCache full:https://registry.npmjs.org/micromark-factory-whitespace cache-miss
+447 silly fetch manifest micromark-util-html-tag-name@^2.0.0
+448 silly packumentCache full:https://registry.npmjs.org/micromark-util-html-tag-name cache-miss
+449 http fetch GET 200 https://registry.npmjs.org/micromark-factory-label 54ms (cache miss)
+450 silly packumentCache full:https://registry.npmjs.org/micromark-factory-label set size:undefined disposed:false
+451 http fetch GET 200 https://registry.npmjs.org/micromark-factory-title 59ms (cache miss)
+452 silly packumentCache full:https://registry.npmjs.org/micromark-factory-title set size:undefined disposed:false
+453 http fetch GET 200 https://registry.npmjs.org/micromark-util-html-tag-name 61ms (cache miss)
+454 silly packumentCache full:https://registry.npmjs.org/micromark-util-html-tag-name set size:undefined disposed:false
+455 http fetch GET 200 https://registry.npmjs.org/micromark-factory-whitespace 61ms (cache miss)
+456 silly packumentCache full:https://registry.npmjs.org/micromark-factory-whitespace set size:undefined disposed:false
+457 http fetch GET 200 https://registry.npmjs.org/@types%2fms 68ms (cache miss)
+458 silly packumentCache full:https://registry.npmjs.org/@types%2fms set size:undefined disposed:false
+459 http fetch GET 200 https://registry.npmjs.org/micromark-factory-destination 144ms (cache miss)
+460 silly packumentCache full:https://registry.npmjs.org/micromark-factory-destination set size:undefined disposed:false
+461 silly placeDep ROOT @types/ms@2.1.0 OK for: @types/debug@4.1.12 want: *
+462 silly placeDep ROOT micromark-factory-destination@2.0.1 OK for: micromark-core-commonmark@2.0.3 want: ^2.0.0
+463 silly placeDep ROOT micromark-factory-label@2.0.1 OK for: micromark-core-commonmark@2.0.3 want: ^2.0.0
+464 silly placeDep ROOT micromark-factory-title@2.0.1 OK for: micromark-core-commonmark@2.0.3 want: ^2.0.0
+465 silly placeDep ROOT micromark-factory-whitespace@2.0.1 OK for: micromark-core-commonmark@2.0.3 want: ^2.0.0
+466 silly placeDep ROOT micromark-util-html-tag-name@2.0.1 OK for: micromark-core-commonmark@2.0.3 want: ^2.0.0
+467 silly placeDep node_modules/parse-entities @types/unist@2.0.11 OK for: parse-entities@4.0.2 want: ^2.0.0
+468 silly placeDep ROOT character-entities-legacy@3.0.0 OK for: parse-entities@4.0.2 want: ^3.0.0
+469 silly placeDep ROOT character-reference-invalid@2.0.1 OK for: parse-entities@4.0.2 want: ^2.0.0
+470 silly placeDep ROOT is-alphanumerical@2.0.1 OK for: parse-entities@4.0.2 want: ^2.0.0
+471 silly placeDep ROOT is-decimal@2.0.1 OK for: parse-entities@4.0.2 want: ^2.0.0
+472 silly placeDep ROOT is-hexadecimal@2.0.1 OK for: parse-entities@4.0.2 want: ^2.0.0
+473 silly fetch manifest is-alphabetical@^2.0.0
+474 silly packumentCache full:https://registry.npmjs.org/is-alphabetical cache-miss
+475 http fetch GET 200 https://registry.npmjs.org/is-alphabetical 59ms (cache miss)
+476 silly packumentCache full:https://registry.npmjs.org/is-alphabetical set size:undefined disposed:false
+477 silly placeDep ROOT is-alphabetical@2.0.1 OK for: is-alphanumerical@2.0.1 want: ^2.0.0
+478 silly placeDep ROOT character-entities-html4@2.1.0 OK for: stringify-entities@4.0.4 want: ^2.0.0
+479 silly placeDep ROOT style-to-object@1.0.14 OK for: style-to-js@1.1.21 want: 1.0.14
+480 silly fetch manifest inline-style-parser@0.2.7
+481 silly packumentCache full:https://registry.npmjs.org/inline-style-parser cache-miss
+482 http fetch GET 200 https://registry.npmjs.org/inline-style-parser 72ms (cache miss)
+483 silly packumentCache full:https://registry.npmjs.org/inline-style-parser set size:undefined disposed:false
+484 silly placeDep ROOT inline-style-parser@0.2.7 OK for: style-to-object@1.0.14 want: 0.2.7
+485 silly placeDep ROOT bail@2.0.2 OK for: unified@11.0.5 want: ^2.0.0
+486 silly placeDep ROOT extend@3.0.2 OK for: unified@11.0.5 want: ^3.0.0
+487 silly placeDep ROOT is-plain-obj@4.1.0 OK for: unified@11.0.5 want: ^4.0.0
+488 silly placeDep ROOT trough@2.2.0 OK for: unified@11.0.5 want: ^2.0.0
+489 silly placeDep ROOT unist-util-visit-parents@6.0.2 OK for: unist-util-visit@5.0.0 want: ^6.0.0
+490 silly reify moves {}
+491 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-wasm32-wasi
+492 silly reify mark deleted [
+492 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-wasm32-wasi'
+492 silly reify ]
+493 silly audit bulk request {
+493 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+493 silly audit   '@babel/code-frame': [ '7.27.1' ],
+493 silly audit   '@babel/compat-data': [ '7.28.5' ],
+493 silly audit   '@babel/core': [ '7.28.5' ],
+493 silly audit   '@babel/generator': [ '7.28.5' ],
+493 silly audit   '@babel/helper-compilation-targets': [ '7.27.2' ],
+493 silly audit   '@babel/helper-globals': [ '7.28.0' ],
+493 silly audit   '@babel/helper-module-imports': [ '7.27.1' ],
+493 silly audit   '@babel/helper-module-transforms': [ '7.28.3' ],
+493 silly audit   '@babel/helper-string-parser': [ '7.27.1' ],
+493 silly audit   '@babel/helper-validator-identifier': [ '7.28.5' ],
+493 silly audit   '@babel/helper-validator-option': [ '7.27.1' ],
+493 silly audit   '@babel/helpers': [ '7.28.4' ],
+493 silly audit   '@babel/parser': [ '7.28.5' ],
+493 silly audit   '@babel/template': [ '7.27.2' ],
+493 silly audit   '@babel/traverse': [ '7.28.5' ],
+493 silly audit   '@babel/types': [ '7.28.5' ],
+493 silly audit   '@emnapi/core': [ '1.7.1' ],
+493 silly audit   '@emnapi/runtime': [ '1.7.1' ],
+493 silly audit   '@emnapi/wasi-threads': [ '1.1.0' ],
+493 silly audit   '@eslint-community/eslint-utils': [ '4.9.0' ],
+493 silly audit   'eslint-visitor-keys': [ '3.4.3', '4.2.1' ],
+493 silly audit   '@eslint-community/regexpp': [ '4.12.2' ],
+493 silly audit   '@eslint/config-array': [ '0.21.1' ],
+493 silly audit   '@eslint/config-helpers': [ '0.4.2' ],
+493 silly audit   '@eslint/core': [ '0.17.0' ],
+493 silly audit   '@eslint/eslintrc': [ '3.3.3' ],
+493 silly audit   '@eslint/js': [ '9.39.2' ],
+493 silly audit   '@eslint/object-schema': [ '2.1.7' ],
+493 silly audit   '@eslint/plugin-kit': [ '0.4.1' ],
+493 silly audit   '@humanfs/core': [ '0.19.1' ],
+493 silly audit   '@humanfs/node': [ '0.16.7' ],
+493 silly audit   '@humanwhocodes/module-importer': [ '1.0.1' ],
+493 silly audit   '@humanwhocodes/retry': [ '0.4.3' ],
+493 silly audit   '@img/colour': [ '1.0.0' ],
+493 silly audit   '@img/sharp-darwin-arm64': [ '0.34.5' ],
+493 silly audit   '@img/sharp-darwin-x64': [ '0.34.5' ],
+493 silly audit   '@img/sharp-libvips-darwin-arm64': [ '1.2.4' ],
+493 silly audit   '@img/sharp-libvips-darwin-x64': [ '1.2.4' ],
+493 silly audit   '@img/sharp-libvips-linux-arm': [ '1.2.4' ],
+493 silly audit   '@img/sharp-libvips-linux-arm64': [ '1.2.4' ],
+493 silly audit   '@img/sharp-libvips-linux-ppc64': [ '1.2.4' ],
+493 silly audit   '@img/sharp-libvips-linux-riscv64': [ '1.2.4' ],
+493 silly audit   '@img/sharp-libvips-linux-s390x': [ '1.2.4' ],
+493 silly audit   '@img/sharp-libvips-linux-x64': [ '1.2.4' ],
+493 silly audit   '@img/sharp-libvips-linuxmusl-arm64': [ '1.2.4' ],
+493 silly audit   '@img/sharp-libvips-linuxmusl-x64': [ '1.2.4' ],
+493 silly audit   '@img/sharp-linux-arm': [ '0.34.5' ],
+493 silly audit   '@img/sharp-linux-arm64': [ '0.34.5' ],
+493 silly audit   '@img/sharp-linux-ppc64': [ '0.34.5' ],
+493 silly audit   '@img/sharp-linux-riscv64': [ '0.34.5' ],
+493 silly audit   '@img/sharp-linux-s390x': [ '0.34.5' ],
+493 silly audit   '@img/sharp-linux-x64': [ '0.34.5' ],
+493 silly audit   '@img/sharp-linuxmusl-arm64': [ '0.34.5' ],
+493 silly audit   '@img/sharp-linuxmusl-x64': [ '0.34.5' ],
+493 silly audit   '@img/sharp-wasm32': [ '0.34.5' ],
+493 silly audit   '@img/sharp-win32-arm64': [ '0.34.5' ],
+493 silly audit   '@img/sharp-win32-ia32': [ '0.34.5' ],
+493 silly audit   '@img/sharp-win32-x64': [ '0.34.5' ],
+493 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+493 silly audit   '@jridgewell/remapping': [ '2.3.5' ],
+493 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+493 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+493 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+493 silly audit   '@napi-rs/wasm-runtime': [ '0.2.12' ],
+493 silly audit   '@next/env': [ '16.0.10' ],
+493 silly audit   '@next/eslint-plugin-next': [ '16.0.10' ],
+493 silly audit   '@next/swc-darwin-arm64': [ '16.0.10' ],
+493 silly audit   '@next/swc-darwin-x64': [ '16.0.10' ],
+493 silly audit   '@next/swc-linux-arm64-gnu': [ '16.0.10' ],
+493 silly audit   '@next/swc-linux-arm64-musl': [ '16.0.10' ],
+493 silly audit   '@next/swc-linux-x64-gnu': [ '16.0.10' ],
+493 silly audit   '@next/swc-linux-x64-musl': [ '16.0.10' ],
+493 silly audit   '@next/swc-win32-arm64-msvc': [ '16.0.10' ],
+493 silly audit   '@next/swc-win32-x64-msvc': [ '16.0.10' ],
+493 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+493 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+493 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+493 silly audit   '@nolyfill/is-core-module': [ '1.0.39' ],
+493 silly audit   '@rtsao/scc': [ '1.1.0' ],
+493 silly audit   '@swc/helpers': [ '0.5.15' ],
+493 silly audit   '@tailwindcss/node': [ '4.1.18' ],
+493 silly audit   '@tailwindcss/oxide': [ '4.1.18' ],
+493 silly audit   '@tailwindcss/oxide-android-arm64': [ '4.1.18' ],
+493 silly audit   '@tailwindcss/oxide-darwin-arm64': [ '4.1.18' ],
+493 silly audit   '@tailwindcss/oxide-darwin-x64': [ '4.1.18' ],
+493 silly audit   '@tailwindcss/oxide-freebsd-x64': [ '4.1.18' ],
+493 silly audit   '@tailwindcss/oxide-linux-arm-gnueabihf': [ '4.1.18' ],
+493 silly audit   '@tailwindcss/oxide-linux-arm64-gnu': [ '4.1.18' ],
+493 silly audit   '@tailwindcss/oxide-linux-arm64-musl': [ '4.1.18' ],
+493 silly audit   '@tailwindcss/oxide-linux-x64-gnu': [ '4.1.18' ],
+493 silly audit   '@tailwindcss/oxide-linux-x64-musl': [ '4.1.18' ],
+493 silly audit   '@tailwindcss/oxide-win32-arm64-msvc': [ '4.1.18' ],
+493 silly audit   '@tailwindcss/oxide-win32-x64-msvc': [ '4.1.18' ],
+493 silly audit   '@tailwindcss/postcss': [ '4.1.18' ],
+493 silly audit   '@tybys/wasm-util': [ '0.10.1' ],
+493 silly audit   '@types/estree': [ '1.0.8' ],
+493 silly audit   '@types/json-schema': [ '7.0.15' ],
+493 silly audit   '@types/json5': [ '0.0.29' ],
+493 silly audit   '@types/node': [ '20.19.27' ],
+493 silly audit   '@types/react': [ '19.2.7' ],
+493 silly audit   '@types/react-dom': [ '19.2.3' ],
+493 silly audit   '@typescript-eslint/eslint-plugin': [ '8.49.0' ],
+493 silly audit   ignore: [ '7.0.5', '5.3.2' ],
+493 silly audit   '@typescript-eslint/parser': [ '8.49.0' ],
+493 silly audit   '@typescript-eslint/project-service': [ '8.49.0' ],
+493 silly audit   '@typescript-eslint/scope-manager': [ '8.49.0' ],
+493 silly audit   '@typescript-eslint/tsconfig-utils': [ '8.49.0' ],
+493 silly audit   '@typescript-eslint/type-utils': [ '8.49.0' ],
+493 silly audit   '@typescript-eslint/types': [ '8.49.0' ],
+493 silly audit   '@typescript-eslint/typescript-estree': [ '8.49.0' ],
+493 silly audit   'brace-expansion': [ '2.0.2', '1.1.12' ],
+493 silly audit   minimatch: [ '9.0.5', '3.1.2' ],
+493 silly audit   semver: [ '7.7.3', '6.3.1' ],
+493 silly audit   '@typescript-eslint/utils': [ '8.49.0' ],
+493 silly audit   '@typescript-eslint/visitor-keys': [ '8.49.0' ],
+493 silly audit   '@unrs/resolver-binding-android-arm-eabi': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-android-arm64': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-darwin-arm64': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-darwin-x64': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-freebsd-x64': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-linux-arm-gnueabihf': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-linux-arm-musleabihf': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-linux-arm64-gnu': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-linux-arm64-musl': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-linux-ppc64-gnu': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-linux-riscv64-gnu': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-linux-riscv64-musl': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-linux-s390x-gnu': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-linux-x64-gnu': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-linux-x64-musl': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-wasm32-wasi': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-win32-arm64-msvc': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-win32-ia32-msvc': [ '1.11.1' ],
+493 silly audit   '@unrs/resolver-binding-win32-x64-msvc': [ '1.11.1' ],
+493 silly audit   acorn: [ '8.15.0' ],
+493 silly audit   'acorn-jsx': [ '5.3.2' ],
+493 silly audit   ajv: [ '6.12.6' ],
+493 silly audit   'ansi-styles': [ '4.3.0' ],
+493 silly audit   argparse: [ '2.0.1' ],
+493 silly audit   'aria-query': [ '5.3.2' ],
+493 silly audit   'array-buffer-byte-length': [ '1.0.2' ],
+493 silly audit   'array-includes': [ '3.1.9' ],
+493 silly audit   'array.prototype.findlast': [ '1.2.5' ],
+493 silly audit   'array.prototype.findlastindex': [ '1.2.6' ],
+493 silly audit   'array.prototype.flat': [ '1.3.3' ],
+493 silly audit   'array.prototype.flatmap': [ '1.3.3' ],
+493 silly audit   'array.prototype.tosorted': [ '1.1.4' ],
+493 silly audit   'arraybuffer.prototype.slice': [ '1.0.4' ],
+493 silly audit   'ast-types-flow': [ '0.0.8' ],
+493 silly audit   'async-function': [ '1.0.0' ],
+493 silly audit   'available-typed-arrays': [ '1.0.7' ],
+493 silly audit   'axe-core': [ '4.11.0' ],
+493 silly audit   'axobject-query': [ '4.1.0' ],
+493 silly audit   'balanced-match': [ '1.0.2' ],
+493 silly audit   'baseline-browser-mapping': [ '2.9.7' ],
+493 silly audit   braces: [ '3.0.3' ],
+493 silly audit   browserslist: [ '4.28.1' ],
+493 silly audit   'call-bind': [ '1.0.8' ],
+493 silly audit   'call-bind-apply-helpers': [ '1.0.2' ],
+493 silly audit   'call-bound': [ '1.0.4' ],
+493 silly audit   callsites: [ '3.1.0' ],
+493 silly audit   'caniuse-lite': [ '1.0.30001760' ],
+493 silly audit   chalk: [ '4.1.2' ],
+493 silly audit   'client-only': [ '0.0.1' ],
+493 silly audit   'color-convert': [ '2.0.1' ],
+493 silly audit   'color-name': [ '1.1.4' ],
+493 silly audit   'concat-map': [ '0.0.1' ],
+493 silly audit   'convert-source-map': [ '2.0.0' ],
+493 silly audit   'cross-spawn': [ '7.0.6' ],
+493 silly audit   csstype: [ '3.2.3' ],
+493 silly audit   'damerau-levenshtein': [ '1.0.8' ],
+493 silly audit   'data-view-buffer': [ '1.0.2' ],
+493 silly audit   'data-view-byte-length': [ '1.0.2' ],
+493 silly audit   'data-view-byte-offset': [ '1.0.1' ],
+493 silly audit   debug: [ '4.4.3', '3.2.7' ],
+493 silly audit   'deep-is': [ '0.1.4' ],
+493 silly audit   'define-data-property': [ '1.1.4' ],
+493 silly audit   'define-properties': [ '1.2.1' ],
+493 silly audit   'detect-libc': [ '2.1.2' ],
+493 silly audit   doctrine: [ '2.1.0' ],
+493 silly audit   'dunder-proto': [ '1.0.1' ],
+493 silly audit   'electron-to-chromium': [ '1.5.267' ],
+493 silly audit   'emoji-regex': [ '9.2.2' ],
+493 silly audit   'enhanced-resolve': [ '5.18.4' ],
+493 silly audit   'es-abstract': [ '1.24.1' ],
+493 silly audit   'es-define-property': [ '1.0.1' ],
+493 silly audit   'es-errors': [ '1.3.0' ],
+493 silly audit   'es-iterator-helpers': [ '1.2.2' ],
+493 silly audit   'es-object-atoms': [ '1.1.1' ],
+493 silly audit   'es-set-tostringtag': [ '2.1.0' ],
+493 silly audit   'es-shim-unscopables': [ '1.1.0' ],
+493 silly audit   'es-to-primitive': [ '1.3.0' ],
+493 silly audit   escalade: [ '3.2.0' ],
+493 silly audit   'escape-string-regexp': [ '4.0.0' ],
+493 silly audit   eslint: [ '9.39.2' ],
+493 silly audit   'eslint-config-next': [ '16.0.10' ],
+493 silly audit   globals: [ '16.4.0', '14.0.0' ],
+493 silly audit   'eslint-import-resolver-node': [ '0.3.9' ],
+493 silly audit   'eslint-import-resolver-typescript': [ '3.10.1' ],
+493 silly audit   'eslint-module-utils': [ '2.12.1' ],
+493 silly audit   'eslint-plugin-import': [ '2.32.0' ],
+493 silly audit   'eslint-plugin-jsx-a11y': [ '6.10.2' ],
+493 silly audit   'eslint-plugin-react': [ '7.37.5' ],
+493 silly audit   'eslint-plugin-react-hooks': [ '7.0.1' ],
+493 silly audit   resolve: [ '2.0.0-next.5', '1.22.11' ],
+493 silly audit   'eslint-scope': [ '8.4.0' ],
+493 silly audit   espree: [ '10.4.0' ],
+493 silly audit   esquery: [ '1.6.0' ],
+493 silly audit   esrecurse: [ '4.3.0' ],
+493 silly audit   estraverse: [ '5.3.0' ],
+493 silly audit   esutils: [ '2.0.3' ],
+493 silly audit   'fast-deep-equal': [ '3.1.3' ],
+493 silly audit   'fast-glob': [ '3.3.1' ],
+493 silly audit   'glob-parent': [ '5.1.2', '6.0.2' ],
+493 silly audit   'fast-json-stable-stringify': [ '2.1.0' ],
+493 silly audit   'fast-levenshtein': [ '2.0.6' ],
+493 silly audit   fastq: [ '1.19.1' ],
+493 silly audit   'file-entry-cache': [ '8.0.0' ],
+493 silly audit   'fill-range': [ '7.1.1' ],
+493 silly audit   'find-up': [ '5.0.0' ],
+493 silly audit   'flat-cache': [ '4.0.1' ],
+493 silly audit   flatted: [ '3.3.3' ],
+493 silly audit   'for-each': [ '0.3.5' ],
+493 silly audit   'function-bind': [ '1.1.2' ],
+493 silly audit   'function.prototype.name': [ '1.1.8' ],
+493 silly audit   'functions-have-names': [ '1.2.3' ],
+493 silly audit   'generator-function': [ '2.0.1' ],
+493 silly audit   gensync: [ '1.0.0-beta.2' ],
+493 silly audit   'get-intrinsic': [ '1.3.0' ],
+493 silly audit   'get-proto': [ '1.0.1' ],
+493 silly audit   'get-symbol-description': [ '1.1.0' ],
+493 silly audit   'get-tsconfig': [ '4.13.0' ],
+493 silly audit   globalthis: [ '1.0.4' ],
+493 silly audit   gopd: [ '1.2.0' ],
+493 silly audit   'graceful-fs': [ '4.2.11' ],
+493 silly audit   'has-bigints': [ '1.1.0' ],
+493 silly audit   'has-flag': [ '4.0.0' ],
+493 silly audit   'has-property-descriptors': [ '1.0.2' ],
+493 silly audit   'has-proto': [ '1.2.0' ],
+493 silly audit   'has-symbols': [ '1.1.0' ],
+493 silly audit   'has-tostringtag': [ '1.0.2' ],
+493 silly audit   hasown: [ '2.0.2' ],
+493 silly audit   'hermes-estree': [ '0.25.1' ],
+493 silly audit   'hermes-parser': [ '0.25.1' ],
+493 silly audit   'import-fresh': [ '3.3.1' ],
+493 silly audit   imurmurhash: [ '0.1.4' ],
+493 silly audit   'internal-slot': [ '1.1.0' ],
+493 silly audit   'is-array-buffer': [ '3.0.5' ],
+493 silly audit   'is-async-function': [ '2.1.1' ],
+493 silly audit   'is-bigint': [ '1.1.0' ],
+493 silly audit   'is-boolean-object': [ '1.2.2' ],
+493 silly audit   'is-bun-module': [ '2.0.0' ],
+493 silly audit   'is-callable': [ '1.2.7' ],
+493 silly audit   'is-core-module': [ '2.16.1' ],
+493 silly audit   'is-data-view': [ '1.0.2' ],
+493 silly audit   'is-date-object': [ '1.1.0' ],
+493 silly audit   'is-extglob': [ '2.1.1' ],
+493 silly audit   'is-finalizationregistry': [ '1.1.1' ],
+493 silly audit   'is-generator-function': [ '1.1.2' ],
+493 silly audit   'is-glob': [ '4.0.3' ],
+493 silly audit   'is-map': [ '2.0.3' ],
+493 silly audit   'is-negative-zero': [ '2.0.3' ],
+493 silly audit   'is-number': [ '7.0.0' ],
+493 silly audit   'is-number-object': [ '1.1.1' ],
+493 silly audit   'is-regex': [ '1.2.1' ],
+493 silly audit   'is-set': [ '2.0.3' ],
+493 silly audit   'is-shared-array-buffer': [ '1.0.4' ],
+493 silly audit   'is-string': [ '1.1.1' ],
+493 silly audit   'is-symbol': [ '1.1.1' ],
+493 silly audit   'is-typed-array': [ '1.1.15' ],
+493 silly audit   'is-weakmap': [ '2.0.2' ],
+493 silly audit   'is-weakref': [ '1.1.1' ],
+493 silly audit   'is-weakset': [ '2.0.4' ],
+493 silly audit   isarray: [ '2.0.5' ],
+493 silly audit   isexe: [ '2.0.0' ],
+493 silly audit   'iterator.prototype': [ '1.1.5' ],
+493 silly audit   jiti: [ '2.6.1' ],
+493 silly audit   'js-tokens': [ '4.0.0' ],
+493 silly audit   'js-yaml': [ '4.1.1' ],
+493 silly audit   jsesc: [ '3.1.0' ],
+493 silly audit   'json-buffer': [ '3.0.1' ],
+493 silly audit   'json-schema-traverse': [ '0.4.1' ],
+493 silly audit   'json-stable-stringify-without-jsonify': [ '1.0.1' ],
+493 silly audit   json5: [ '2.2.3', '1.0.2' ],
+493 silly audit   'jsx-ast-utils': [ '3.3.5' ],
+493 silly audit   keyv: [ '4.5.4' ],
+493 silly audit   'language-subtag-registry': [ '0.3.23' ],
+493 silly audit   'language-tags': [ '1.0.9' ],
+493 silly audit   levn: [ '0.4.1' ],
+493 silly audit   lightningcss: [ '1.30.2' ],
+493 silly audit   'lightningcss-android-arm64': [ '1.30.2' ],
+493 silly audit   'lightningcss-darwin-arm64': [ '1.30.2' ],
+493 silly audit   'lightningcss-darwin-x64': [ '1.30.2' ],
+493 silly audit   'lightningcss-freebsd-x64': [ '1.30.2' ],
+493 silly audit   'lightningcss-linux-arm-gnueabihf': [ '1.30.2' ],
+493 silly audit   'lightningcss-linux-arm64-gnu': [ '1.30.2' ],
+493 silly audit   'lightningcss-linux-arm64-musl': [ '1.30.2' ],
+493 silly audit   'lightningcss-linux-x64-gnu': [ '1.30.2' ],
+493 silly audit   'lightningcss-linux-x64-musl': [ '1.30.2' ],
+493 silly audit   'lightningcss-win32-arm64-msvc': [ '1.30.2' ],
+493 silly audit   'lightningcss-win32-x64-msvc': [ '1.30.2' ],
+493 silly audit   'locate-path': [ '6.0.0' ],
+493 silly audit   'lodash.merge': [ '4.6.2' ],
+493 silly audit   'loose-envify': [ '1.4.0' ],
+493 silly audit   'lru-cache': [ '5.1.1' ],
+493 silly audit   'magic-string': [ '0.30.21' ],
+493 silly audit   'math-intrinsics': [ '1.1.0' ],
+493 silly audit   merge2: [ '1.4.1' ],
+493 silly audit   micromatch: [ '4.0.8' ],
+493 silly audit   minimist: [ '1.2.8' ],
+493 silly audit   ms: [ '2.1.3' ],
+493 silly audit   nanoid: [ '3.3.11' ],
+493 silly audit   'napi-postinstall': [ '0.3.4' ],
+493 silly audit   'natural-compare': [ '1.4.0' ],
+493 silly audit   next: [ '16.0.10' ],
+493 silly audit   postcss: [ '8.4.31', '8.5.6' ],
+493 silly audit   'node-releases': [ '2.0.27' ],
+493 silly audit   'object-assign': [ '4.1.1' ],
+493 silly audit   'object-inspect': [ '1.13.4' ],
+493 silly audit   'object-keys': [ '1.1.1' ],
+493 silly audit   'object.assign': [ '4.1.7' ],
+493 silly audit   'object.entries': [ '1.1.9' ],
+493 silly audit   'object.fromentries': [ '2.0.8' ],
+493 silly audit   'object.groupby': [ '1.0.3' ],
+493 silly audit   'object.values': [ '1.2.1' ],
+493 silly audit   optionator: [ '0.9.4' ],
+493 silly audit   'own-keys': [ '1.0.1' ],
+493 silly audit   'p-limit': [ '3.1.0' ],
+493 silly audit   'p-locate': [ '5.0.0' ],
+493 silly audit   'parent-module': [ '1.0.1' ],
+493 silly audit   'path-exists': [ '4.0.0' ],
+493 silly audit   'path-key': [ '3.1.1' ],
+493 silly audit   'path-parse': [ '1.0.7' ],
+493 silly audit   picocolors: [ '1.1.1' ],
+493 silly audit   picomatch: [ '2.3.1', '4.0.3' ],
+493 silly audit   'possible-typed-array-names': [ '1.1.0' ],
+493 silly audit   'prelude-ls': [ '1.2.1' ],
+493 silly audit   'prop-types': [ '15.8.1' ],
+493 silly audit   punycode: [ '2.3.1' ],
+493 silly audit   'queue-microtask': [ '1.2.3' ],
+493 silly audit   react: [ '19.2.1' ],
+493 silly audit   'react-dom': [ '19.2.1' ],
+493 silly audit   'react-is': [ '16.13.1' ],
+493 silly audit   'reflect.getprototypeof': [ '1.0.10' ],
+493 silly audit   'regexp.prototype.flags': [ '1.5.4' ],
+493 silly audit   'resolve-from': [ '4.0.0' ],
+493 silly audit   'resolve-pkg-maps': [ '1.0.0' ],
+493 silly audit   reusify: [ '1.1.0' ],
+493 silly audit   'run-parallel': [ '1.2.0' ],
+493 silly audit   'safe-array-concat': [ '1.1.3' ],
+493 silly audit   'safe-push-apply': [ '1.0.0' ],
+493 silly audit   'safe-regex-test': [ '1.1.0' ],
+493 silly audit   scheduler: [ '0.27.0' ],
+493 silly audit   'set-function-length': [ '1.2.2' ],
+493 silly audit   'set-function-name': [ '2.0.2' ],
+493 silly audit   'set-proto': [ '1.0.0' ],
+493 silly audit   sharp: [ '0.34.5' ],
+493 silly audit   'shebang-command': [ '2.0.0' ],
+493 silly audit   'shebang-regex': [ '3.0.0' ],
+493 silly audit   'side-channel': [ '1.1.0' ],
+493 silly audit   'side-channel-list': [ '1.0.0' ],
+493 silly audit   'side-channel-map': [ '1.0.1' ],
+493 silly audit   'side-channel-weakmap': [ '1.0.2' ],
+493 silly audit   'source-map-js': [ '1.2.1' ],
+493 silly audit   'stable-hash': [ '0.0.5' ],
+493 silly audit   'stop-iteration-iterator': [ '1.1.0' ],
+493 silly audit   'string.prototype.includes': [ '2.0.1' ],
+493 silly audit   'string.prototype.matchall': [ '4.0.12' ],
+493 silly audit   'string.prototype.repeat': [ '1.0.0' ],
+493 silly audit   'string.prototype.trim': [ '1.2.10' ],
+493 silly audit   'string.prototype.trimend': [ '1.0.9' ],
+493 silly audit   'string.prototype.trimstart': [ '1.0.8' ],
+493 silly audit   'strip-bom': [ '3.0.0' ],
+493 silly audit   'strip-json-comments': [ '3.1.1' ],
+493 silly audit   'styled-jsx': [ '5.1.6' ],
+493 silly audit   'supports-color': [ '7.2.0' ],
+493 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+493 silly audit   tailwindcss: [ '4.1.18' ],
+493 silly audit   tapable: [ '2.3.0' ],
+493 silly audit   tinyglobby: [ '0.2.15' ],
+493 silly audit   fdir: [ '6.5.0' ],
+493 silly audit   'to-regex-range': [ '5.0.1' ],
+493 silly audit   'ts-api-utils': [ '2.1.0' ],
+493 silly audit   'tsconfig-paths': [ '3.15.0' ],
+493 silly audit   tslib: [ '2.8.1' ],
+493 silly audit   'type-check': [ '0.4.0' ],
+493 silly audit   'typed-array-buffer': [ '1.0.3' ],
+493 silly audit   'typed-array-byte-length': [ '1.0.3' ],
+493 silly audit   'typed-array-byte-offset': [ '1.0.4' ],
+493 silly audit   'typed-array-length': [ '1.0.7' ],
+493 silly audit   typescript: [ '5.9.3' ],
+493 silly audit   'typescript-eslint': [ '8.49.0' ],
+493 silly audit   'unbox-primitive': [ '1.1.0' ],
+493 silly audit   'undici-types': [ '6.21.0' ],
+493 silly audit   'unrs-resolver': [ '1.11.1' ],
+493 silly audit   'update-browserslist-db': [ '1.2.2' ],
+493 silly audit   'uri-js': [ '4.4.1' ],
+493 silly audit   which: [ '2.0.2' ],
+493 silly audit   'which-boxed-primitive': [ '1.1.1' ],
+493 silly audit   'which-builtin-type': [ '1.2.1' ],
+493 silly audit   'which-collection': [ '1.0.2' ],
+493 silly audit   'which-typed-array': [ '1.1.19' ],
+493 silly audit   'word-wrap': [ '1.2.5' ],
+493 silly audit   yallist: [ '3.1.1' ],
+493 silly audit   'yocto-queue': [ '0.1.0' ],
+493 silly audit   zod: [ '4.1.13' ],
+493 silly audit   'zod-validation-error': [ '4.0.2' ],
+493 silly audit   '@google/generative-ai': [ '0.24.1' ],
+493 silly audit   clsx: [ '2.1.1' ],
+493 silly audit   'lucide-react': [ '0.561.0' ],
+493 silly audit   'react-markdown': [ '10.1.0' ],
+493 silly audit   'tailwind-merge': [ '3.4.0' ],
+493 silly audit   zustand: [ '5.0.9' ],
+493 silly audit   '@types/hast': [ '3.0.4' ],
+493 silly audit   '@types/mdast': [ '4.0.4' ],
+493 silly audit   devlop: [ '1.1.0' ],
+493 silly audit   'hast-util-to-jsx-runtime': [ '2.3.6' ],
+493 silly audit   'html-url-attributes': [ '3.0.1' ],
+493 silly audit   'mdast-util-to-hast': [ '13.2.1' ],
+493 silly audit   'remark-parse': [ '11.0.0' ],
+493 silly audit   'remark-rehype': [ '11.1.2' ],
+493 silly audit   unified: [ '11.0.5' ],
+493 silly audit   'unist-util-visit': [ '5.0.0' ],
+493 silly audit   vfile: [ '6.0.3' ],
+493 silly audit   '@types/unist': [ '3.0.3', '2.0.11' ],
+493 silly audit   dequal: [ '2.0.3' ],
+493 silly audit   'comma-separated-tokens': [ '2.0.3' ],
+493 silly audit   'estree-util-is-identifier-name': [ '3.0.0' ],
+493 silly audit   'hast-util-whitespace': [ '3.0.0' ],
+493 silly audit   'mdast-util-mdx-expression': [ '2.0.1' ],
+493 silly audit   'mdast-util-mdx-jsx': [ '3.2.0' ],
+493 silly audit   'mdast-util-mdxjs-esm': [ '2.0.1' ],
+493 silly audit   'property-information': [ '7.1.0' ],
+493 silly audit   'space-separated-tokens': [ '2.0.2' ],
+493 silly audit   'style-to-js': [ '1.1.21' ],
+493 silly audit   'unist-util-position': [ '5.0.0' ],
+493 silly audit   'vfile-message': [ '4.0.3' ],
+493 silly audit   '@types/estree-jsx': [ '1.0.5' ],
+493 silly audit   'mdast-util-from-markdown': [ '2.0.2' ],
+493 silly audit   'mdast-util-to-markdown': [ '2.1.2' ],
+493 silly audit   'decode-named-character-reference': [ '1.2.0' ],
+493 silly audit   'mdast-util-to-string': [ '4.0.0' ],
+493 silly audit   micromark: [ '4.0.2' ],
+493 silly audit   'micromark-util-decode-numeric-character-reference': [ '2.0.2' ],
+493 silly audit   'micromark-util-decode-string': [ '2.0.1' ],
+493 silly audit   'micromark-util-normalize-identifier': [ '2.0.1' ],
+493 silly audit   'micromark-util-symbol': [ '2.0.1' ],
+493 silly audit   'micromark-util-types': [ '2.0.2' ],
+493 silly audit   'unist-util-stringify-position': [ '4.0.0' ],
+493 silly audit   'character-entities': [ '2.0.2' ],
+493 silly audit   ccount: [ '2.0.1' ],
+493 silly audit   'parse-entities': [ '4.0.2' ],
+493 silly audit   'stringify-entities': [ '4.0.4' ],
+493 silly audit   '@ungap/structured-clone': [ '1.3.0' ],
+493 silly audit   'micromark-util-sanitize-uri': [ '2.0.1' ],
+493 silly audit   'trim-lines': [ '3.0.1' ],
+493 silly audit   'longest-streak': [ '3.1.0' ],
+493 silly audit   'mdast-util-phrasing': [ '4.1.0' ],
+493 silly audit   'micromark-util-classify-character': [ '2.0.1' ],
+493 silly audit   zwitch: [ '2.0.4' ],
+493 silly audit   'unist-util-is': [ '6.0.1' ],
+493 silly audit   '@types/debug': [ '4.1.12' ],
+493 silly audit   'micromark-core-commonmark': [ '2.0.3' ],
+493 silly audit   'micromark-factory-space': [ '2.0.1' ],
+493 silly audit   'micromark-util-character': [ '2.1.1' ],
+493 silly audit   'micromark-util-chunked': [ '2.0.1' ],
+493 silly audit   'micromark-util-combine-extensions': [ '2.0.1' ],
+493 silly audit   'micromark-util-encode': [ '2.0.1' ],
+493 silly audit   'micromark-util-resolve-all': [ '2.0.1' ],
+493 silly audit   'micromark-util-subtokenize': [ '2.1.0' ],
+493 silly audit   '@types/ms': [ '2.1.0' ],
+493 silly audit   'micromark-factory-destination': [ '2.0.1' ],
+493 silly audit   'micromark-factory-label': [ '2.0.1' ],
+493 silly audit   'micromark-factory-title': [ '2.0.1' ],
+493 silly audit   'micromark-factory-whitespace': [ '2.0.1' ],
+493 silly audit   'micromark-util-html-tag-name': [ '2.0.1' ],
+493 silly audit   'character-entities-legacy': [ '3.0.0' ],
+493 silly audit   'character-reference-invalid': [ '2.0.1' ],
+493 silly audit   'is-alphanumerical': [ '2.0.1' ],
+493 silly audit   'is-decimal': [ '2.0.1' ],
+493 silly audit   'is-hexadecimal': [ '2.0.1' ],
+493 silly audit   'is-alphabetical': [ '2.0.1' ],
+493 silly audit   'character-entities-html4': [ '2.1.0' ],
+493 silly audit   'style-to-object': [ '1.0.14' ],
+493 silly audit   'inline-style-parser': [ '0.2.7' ],
+493 silly audit   bail: [ '2.0.2' ],
+493 silly audit   extend: [ '3.0.2' ],
+493 silly audit   'is-plain-obj': [ '4.1.0' ],
+493 silly audit   trough: [ '2.2.0' ],
+493 silly audit   'unist-util-visit-parents': [ '6.0.2' ],
+493 silly audit   '@tailwindcss/oxide-wasm32-wasi': [ '4.1.18' ]
+493 silly audit }
+494 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-win32-x64-msvc
+495 silly reify mark deleted [
+495 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-win32-x64-msvc'
+495 silly reify ]
+496 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-win32-arm64-msvc
+497 silly reify mark deleted [
+497 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-win32-arm64-msvc'
+497 silly reify ]
+498 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-linux-x64-musl
+499 silly reify mark deleted [
+499 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-linux-x64-musl'
+499 silly reify ]
+500 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-linux-x64-gnu
+501 silly reify mark deleted [
+501 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-linux-x64-gnu'
+501 silly reify ]
+502 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-linux-arm64-musl
+503 silly reify mark deleted [
+503 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-linux-arm64-musl'
+503 silly reify ]
+504 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-linux-arm64-gnu
+505 silly reify mark deleted [
+505 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-linux-arm64-gnu'
+505 silly reify ]
+506 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-linux-arm-gnueabihf
+507 silly reify mark deleted [
+507 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-linux-arm-gnueabihf'
+507 silly reify ]
+508 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-freebsd-x64
+509 silly reify mark deleted [
+509 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-freebsd-x64'
+509 silly reify ]
+510 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-darwin-x64
+511 silly reify mark deleted [
+511 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-darwin-x64'
+511 silly reify ]
+512 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-android-arm64
+513 silly reify mark deleted [
+513 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/lightningcss-android-arm64'
+513 silly reify ]
+514 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-win32-x64-msvc
+515 silly reify mark deleted [
+515 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-win32-x64-msvc'
+515 silly reify ]
+516 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-win32-ia32-msvc
+517 silly reify mark deleted [
+517 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-win32-ia32-msvc'
+517 silly reify ]
+518 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-win32-arm64-msvc
+519 silly reify mark deleted [
+519 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-win32-arm64-msvc'
+519 silly reify ]
+520 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-wasm32-wasi
+521 silly reify mark deleted [
+521 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-wasm32-wasi'
+521 silly reify ]
+522 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-x64-musl
+523 silly reify mark deleted [
+523 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-x64-musl'
+523 silly reify ]
+524 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-x64-gnu
+525 silly reify mark deleted [
+525 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-x64-gnu'
+525 silly reify ]
+526 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-s390x-gnu
+527 silly reify mark deleted [
+527 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-s390x-gnu'
+527 silly reify ]
+528 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-riscv64-musl
+529 silly reify mark deleted [
+529 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-riscv64-musl'
+529 silly reify ]
+530 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-riscv64-gnu
+531 silly reify mark deleted [
+531 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-riscv64-gnu'
+531 silly reify ]
+532 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-ppc64-gnu
+533 silly reify mark deleted [
+533 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-ppc64-gnu'
+533 silly reify ]
+534 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-arm64-musl
+535 silly reify mark deleted [
+535 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-arm64-musl'
+535 silly reify ]
+536 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-arm64-gnu
+537 silly reify mark deleted [
+537 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-arm64-gnu'
+537 silly reify ]
+538 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-arm-musleabihf
+539 silly reify mark deleted [
+539 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-arm-musleabihf'
+539 silly reify ]
+540 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-arm-gnueabihf
+541 silly reify mark deleted [
+541 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-linux-arm-gnueabihf'
+541 silly reify ]
+542 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-freebsd-x64
+543 silly reify mark deleted [
+543 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-freebsd-x64'
+543 silly reify ]
+544 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-darwin-x64
+545 silly reify mark deleted [
+545 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-darwin-x64'
+545 silly reify ]
+546 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-android-arm64
+547 silly reify mark deleted [
+547 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-android-arm64'
+547 silly reify ]
+548 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-android-arm-eabi
+549 silly reify mark deleted [
+549 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@unrs/resolver-binding-android-arm-eabi'
+549 silly reify ]
+550 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-win32-x64-msvc
+551 silly reify mark deleted [
+551 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-win32-x64-msvc'
+551 silly reify ]
+552 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-win32-arm64-msvc
+553 silly reify mark deleted [
+553 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-win32-arm64-msvc'
+553 silly reify ]
+554 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-linux-x64-musl
+555 silly reify mark deleted [
+555 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-linux-x64-musl'
+555 silly reify ]
+556 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-linux-x64-gnu
+557 silly reify mark deleted [
+557 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-linux-x64-gnu'
+557 silly reify ]
+558 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-linux-arm64-musl
+559 silly reify mark deleted [
+559 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-linux-arm64-musl'
+559 silly reify ]
+560 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-linux-arm64-gnu
+561 silly reify mark deleted [
+561 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-linux-arm64-gnu'
+561 silly reify ]
+562 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-linux-arm-gnueabihf
+563 silly reify mark deleted [
+563 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-linux-arm-gnueabihf'
+563 silly reify ]
+564 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-freebsd-x64
+565 silly reify mark deleted [
+565 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-freebsd-x64'
+565 silly reify ]
+566 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-darwin-x64
+567 silly reify mark deleted [
+567 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-darwin-x64'
+567 silly reify ]
+568 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-android-arm64
+569 silly reify mark deleted [
+569 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@tailwindcss/oxide-android-arm64'
+569 silly reify ]
+570 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@next/swc-win32-x64-msvc
+571 silly reify mark deleted [
+571 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@next/swc-win32-x64-msvc'
+571 silly reify ]
+572 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@next/swc-win32-arm64-msvc
+573 silly reify mark deleted [
+573 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@next/swc-win32-arm64-msvc'
+573 silly reify ]
+574 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@next/swc-linux-x64-musl
+575 silly reify mark deleted [
+575 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@next/swc-linux-x64-musl'
+575 silly reify ]
+576 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@next/swc-linux-x64-gnu
+577 silly reify mark deleted [
+577 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@next/swc-linux-x64-gnu'
+577 silly reify ]
+578 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@next/swc-linux-arm64-musl
+579 silly reify mark deleted [
+579 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@next/swc-linux-arm64-musl'
+579 silly reify ]
+580 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@next/swc-linux-arm64-gnu
+581 silly reify mark deleted [
+581 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@next/swc-linux-arm64-gnu'
+581 silly reify ]
+582 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@next/swc-darwin-x64
+583 silly reify mark deleted [
+583 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@next/swc-darwin-x64'
+583 silly reify ]
+584 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-win32-x64
+585 silly reify mark deleted [
+585 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-win32-x64'
+585 silly reify ]
+586 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-win32-ia32
+587 silly reify mark deleted [
+587 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-win32-ia32'
+587 silly reify ]
+588 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-win32-arm64
+589 silly reify mark deleted [
+589 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-win32-arm64'
+589 silly reify ]
+590 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-wasm32
+591 silly reify mark deleted [
+591 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-wasm32'
+591 silly reify ]
+592 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-linuxmusl-x64
+593 silly reify mark deleted [
+593 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-linuxmusl-x64'
+593 silly reify ]
+594 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-linuxmusl-arm64
+595 silly reify mark deleted [
+595 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-linuxmusl-arm64'
+595 silly reify ]
+596 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-linux-x64
+597 silly reify mark deleted [
+597 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-linux-x64'
+597 silly reify ]
+598 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-linux-s390x
+599 silly reify mark deleted [
+599 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-linux-s390x'
+599 silly reify ]
+600 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-linux-riscv64
+601 silly reify mark deleted [
+601 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-linux-riscv64'
+601 silly reify ]
+602 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-linux-ppc64
+603 silly reify mark deleted [
+603 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-linux-ppc64'
+603 silly reify ]
+604 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-linux-arm64
+605 silly reify mark deleted [
+605 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-linux-arm64'
+605 silly reify ]
+606 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-linux-arm
+607 silly reify mark deleted [
+607 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-linux-arm'
+607 silly reify ]
+608 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-linuxmusl-x64
+609 silly reify mark deleted [
+609 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-linuxmusl-x64'
+609 silly reify ]
+610 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-linuxmusl-arm64
+611 silly reify mark deleted [
+611 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-linuxmusl-arm64'
+611 silly reify ]
+612 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-linux-x64
+613 silly reify mark deleted [
+613 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-linux-x64'
+613 silly reify ]
+614 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-linux-s390x
+615 silly reify mark deleted [
+615 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-linux-s390x'
+615 silly reify ]
+616 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-linux-riscv64
+617 silly reify mark deleted [
+617 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-linux-riscv64'
+617 silly reify ]
+618 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-linux-ppc64
+619 silly reify mark deleted [
+619 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-linux-ppc64'
+619 silly reify ]
+620 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-linux-arm64
+621 silly reify mark deleted [
+621 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-linux-arm64'
+621 silly reify ]
+622 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-linux-arm
+623 silly reify mark deleted [
+623 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-linux-arm'
+623 silly reify ]
+624 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-darwin-x64
+625 silly reify mark deleted [
+625 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-libvips-darwin-x64'
+625 silly reify ]
+626 verbose reify failed optional dependency /Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-darwin-x64
+627 silly reify mark deleted [
+627 silly reify   '/Users/rodrigo/Documents/PM Copilot prototype/node_modules/@img/sharp-darwin-x64'
+627 silly reify ]
+628 http cache unist-util-visit-parents@https://registry.npmjs.org/unist-util-visit-parents/-/unist-util-visit-parents-6.0.2.tgz 0ms (cache hit)
+629 http cache trough@https://registry.npmjs.org/trough/-/trough-2.2.0.tgz 0ms (cache hit)
+630 http cache bail@https://registry.npmjs.org/bail/-/bail-2.0.2.tgz 0ms (cache hit)
+631 http cache inline-style-parser@https://registry.npmjs.org/inline-style-parser/-/inline-style-parser-0.2.7.tgz 0ms (cache hit)
+632 http cache is-plain-obj@https://registry.npmjs.org/is-plain-obj/-/is-plain-obj-4.1.0.tgz 0ms (cache hit)
+633 http cache extend@https://registry.npmjs.org/extend/-/extend-3.0.2.tgz 0ms (cache hit)
+634 http cache character-entities-html4@https://registry.npmjs.org/character-entities-html4/-/character-entities-html4-2.1.0.tgz 0ms (cache hit)
+635 http cache is-alphabetical@https://registry.npmjs.org/is-alphabetical/-/is-alphabetical-2.0.1.tgz 0ms (cache hit)
+636 http cache is-hexadecimal@https://registry.npmjs.org/is-hexadecimal/-/is-hexadecimal-2.0.1.tgz 0ms (cache hit)
+637 http cache style-to-object@https://registry.npmjs.org/style-to-object/-/style-to-object-1.0.14.tgz 0ms (cache hit)
+638 http cache is-decimal@https://registry.npmjs.org/is-decimal/-/is-decimal-2.0.1.tgz 0ms (cache hit)
+639 http cache is-alphanumerical@https://registry.npmjs.org/is-alphanumerical/-/is-alphanumerical-2.0.1.tgz 0ms (cache hit)
+640 http cache micromark-util-html-tag-name@https://registry.npmjs.org/micromark-util-html-tag-name/-/micromark-util-html-tag-name-2.0.1.tgz 0ms (cache hit)
+641 http cache micromark-factory-whitespace@https://registry.npmjs.org/micromark-factory-whitespace/-/micromark-factory-whitespace-2.0.1.tgz 0ms (cache hit)
+642 http cache character-entities-legacy@https://registry.npmjs.org/character-entities-legacy/-/character-entities-legacy-3.0.0.tgz 0ms (cache hit)
+643 http cache character-reference-invalid@https://registry.npmjs.org/character-reference-invalid/-/character-reference-invalid-2.0.1.tgz 0ms (cache hit)
+644 http cache micromark-factory-title@https://registry.npmjs.org/micromark-factory-title/-/micromark-factory-title-2.0.1.tgz 0ms (cache hit)
+645 http cache micromark-factory-label@https://registry.npmjs.org/micromark-factory-label/-/micromark-factory-label-2.0.1.tgz 0ms (cache hit)
+646 http cache micromark-util-subtokenize@https://registry.npmjs.org/micromark-util-subtokenize/-/micromark-util-subtokenize-2.1.0.tgz 0ms (cache hit)
+647 http cache @types/ms@https://registry.npmjs.org/@types/ms/-/ms-2.1.0.tgz 0ms (cache hit)
+648 http cache micromark-factory-destination@https://registry.npmjs.org/micromark-factory-destination/-/micromark-factory-destination-2.0.1.tgz 0ms (cache hit)
+649 http cache micromark-util-resolve-all@https://registry.npmjs.org/micromark-util-resolve-all/-/micromark-util-resolve-all-2.0.1.tgz 0ms (cache hit)
+650 http cache micromark-util-encode@https://registry.npmjs.org/micromark-util-encode/-/micromark-util-encode-2.0.1.tgz 0ms (cache hit)
+651 http cache micromark-factory-space@https://registry.npmjs.org/micromark-factory-space/-/micromark-factory-space-2.0.1.tgz 0ms (cache hit)
+652 http cache micromark-util-character@https://registry.npmjs.org/micromark-util-character/-/micromark-util-character-2.1.1.tgz 0ms (cache hit)
+653 http cache micromark-util-chunked@https://registry.npmjs.org/micromark-util-chunked/-/micromark-util-chunked-2.0.1.tgz 0ms (cache hit)
+654 http cache @types/debug@https://registry.npmjs.org/@types/debug/-/debug-4.1.12.tgz 0ms (cache hit)
+655 http cache micromark-util-combine-extensions@https://registry.npmjs.org/micromark-util-combine-extensions/-/micromark-util-combine-extensions-2.0.1.tgz 0ms (cache hit)
+656 http cache micromark-core-commonmark@https://registry.npmjs.org/micromark-core-commonmark/-/micromark-core-commonmark-2.0.3.tgz 0ms (cache hit)
+657 http cache zwitch@https://registry.npmjs.org/zwitch/-/zwitch-2.0.4.tgz 0ms (cache hit)
+658 http cache unist-util-is@https://registry.npmjs.org/unist-util-is/-/unist-util-is-6.0.1.tgz 0ms (cache hit)
+659 http cache trim-lines@https://registry.npmjs.org/trim-lines/-/trim-lines-3.0.1.tgz 0ms (cache hit)
+660 http cache @ungap/structured-clone@https://registry.npmjs.org/@ungap/structured-clone/-/structured-clone-1.3.0.tgz 0ms (cache hit)
+661 http cache mdast-util-phrasing@https://registry.npmjs.org/mdast-util-phrasing/-/mdast-util-phrasing-4.1.0.tgz 0ms (cache hit)
+662 http cache longest-streak@https://registry.npmjs.org/longest-streak/-/longest-streak-3.1.0.tgz 0ms (cache hit)
+663 http cache micromark-util-classify-character@https://registry.npmjs.org/micromark-util-classify-character/-/micromark-util-classify-character-2.0.1.tgz 0ms (cache hit)
+664 http cache micromark-util-sanitize-uri@https://registry.npmjs.org/micromark-util-sanitize-uri/-/micromark-util-sanitize-uri-2.0.1.tgz 0ms (cache hit)
+665 http cache ccount@https://registry.npmjs.org/ccount/-/ccount-2.0.1.tgz 0ms (cache hit)
+666 http cache stringify-entities@https://registry.npmjs.org/stringify-entities/-/stringify-entities-4.0.4.tgz 0ms (cache hit)
+667 http cache character-entities@https://registry.npmjs.org/character-entities/-/character-entities-2.0.2.tgz 0ms (cache hit)
+668 http cache unist-util-stringify-position@https://registry.npmjs.org/unist-util-stringify-position/-/unist-util-stringify-position-4.0.0.tgz 0ms (cache hit)
+669 http cache parse-entities@https://registry.npmjs.org/parse-entities/-/parse-entities-4.0.2.tgz 0ms (cache hit)
+670 http cache micromark-util-types@https://registry.npmjs.org/micromark-util-types/-/micromark-util-types-2.0.2.tgz 0ms (cache hit)
+671 http cache micromark-util-normalize-identifier@https://registry.npmjs.org/micromark-util-normalize-identifier/-/micromark-util-normalize-identifier-2.0.1.tgz 0ms (cache hit)
+672 http cache micromark-util-decode-string@https://registry.npmjs.org/micromark-util-decode-string/-/micromark-util-decode-string-2.0.1.tgz 0ms (cache hit)
+673 http cache micromark-util-decode-numeric-character-reference@https://registry.npmjs.org/micromark-util-decode-numeric-character-reference/-/micromark-util-decode-numeric-character-reference-2.0.2.tgz 0ms (cache hit)
+674 http cache micromark-util-symbol@https://registry.npmjs.org/micromark-util-symbol/-/micromark-util-symbol-2.0.1.tgz 0ms (cache hit)
+675 http cache micromark@https://registry.npmjs.org/micromark/-/micromark-4.0.2.tgz 0ms (cache hit)
+676 http cache mdast-util-to-markdown@https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-2.1.2.tgz 0ms (cache hit)
+677 http cache decode-named-character-reference@https://registry.npmjs.org/decode-named-character-reference/-/decode-named-character-reference-1.2.0.tgz 0ms (cache hit)
+678 http cache mdast-util-to-string@https://registry.npmjs.org/mdast-util-to-string/-/mdast-util-to-string-4.0.0.tgz 0ms (cache hit)
+679 http cache @types/estree-jsx@https://registry.npmjs.org/@types/estree-jsx/-/estree-jsx-1.0.5.tgz 0ms (cache hit)
+680 http cache vfile-message@https://registry.npmjs.org/vfile-message/-/vfile-message-4.0.3.tgz 0ms (cache hit)
+681 http cache unist-util-position@https://registry.npmjs.org/unist-util-position/-/unist-util-position-5.0.0.tgz 0ms (cache hit)
+682 http cache mdast-util-mdxjs-esm@https://registry.npmjs.org/mdast-util-mdxjs-esm/-/mdast-util-mdxjs-esm-2.0.1.tgz 0ms (cache hit)
+683 http cache hast-util-whitespace@https://registry.npmjs.org/hast-util-whitespace/-/hast-util-whitespace-3.0.0.tgz 0ms (cache hit)
+684 http cache mdast-util-from-markdown@https://registry.npmjs.org/mdast-util-from-markdown/-/mdast-util-from-markdown-2.0.2.tgz 0ms (cache hit)
+685 http cache space-separated-tokens@https://registry.npmjs.org/space-separated-tokens/-/space-separated-tokens-2.0.2.tgz 0ms (cache hit)
+686 http cache style-to-js@https://registry.npmjs.org/style-to-js/-/style-to-js-1.1.21.tgz 0ms (cache hit)
+687 http cache property-information@https://registry.npmjs.org/property-information/-/property-information-7.1.0.tgz 0ms (cache hit)
+688 http cache dequal@https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz 0ms (cache hit)
+689 http cache estree-util-is-identifier-name@https://registry.npmjs.org/estree-util-is-identifier-name/-/estree-util-is-identifier-name-3.0.0.tgz 0ms (cache hit)
+690 http cache comma-separated-tokens@https://registry.npmjs.org/comma-separated-tokens/-/comma-separated-tokens-2.0.3.tgz 0ms (cache hit)
+691 http cache @types/unist@https://registry.npmjs.org/@types/unist/-/unist-3.0.3.tgz 0ms (cache hit)
+692 http cache vfile@https://registry.npmjs.org/vfile/-/vfile-6.0.3.tgz 0ms (cache hit)
+693 http cache unified@https://registry.npmjs.org/unified/-/unified-11.0.5.tgz 0ms (cache hit)
+694 http cache remark-rehype@https://registry.npmjs.org/remark-rehype/-/remark-rehype-11.1.2.tgz 0ms (cache hit)
+695 http cache remark-parse@https://registry.npmjs.org/remark-parse/-/remark-parse-11.0.0.tgz 0ms (cache hit)
+696 http cache unist-util-visit@https://registry.npmjs.org/unist-util-visit/-/unist-util-visit-5.0.0.tgz 0ms (cache hit)
+697 http cache mdast-util-to-hast@https://registry.npmjs.org/mdast-util-to-hast/-/mdast-util-to-hast-13.2.1.tgz 0ms (cache hit)
+698 http cache html-url-attributes@https://registry.npmjs.org/html-url-attributes/-/html-url-attributes-3.0.1.tgz 0ms (cache hit)
+699 http cache hast-util-to-jsx-runtime@https://registry.npmjs.org/hast-util-to-jsx-runtime/-/hast-util-to-jsx-runtime-2.3.6.tgz 0ms (cache hit)
+700 http cache devlop@https://registry.npmjs.org/devlop/-/devlop-1.1.0.tgz 0ms (cache hit)
+701 http cache @types/mdast@https://registry.npmjs.org/@types/mdast/-/mdast-4.0.4.tgz 0ms (cache hit)
+702 http cache zustand@https://registry.npmjs.org/zustand/-/zustand-5.0.9.tgz 0ms (cache hit)
+703 http cache @types/hast@https://registry.npmjs.org/@types/hast/-/hast-3.0.4.tgz 0ms (cache hit)
+704 http cache react-markdown@https://registry.npmjs.org/react-markdown/-/react-markdown-10.1.0.tgz 0ms (cache hit)
+705 http cache tailwind-merge@https://registry.npmjs.org/tailwind-merge/-/tailwind-merge-3.4.0.tgz 0ms (cache hit)
+706 http cache lucide-react@https://registry.npmjs.org/lucide-react/-/lucide-react-0.561.0.tgz 0ms (cache hit)
+707 http cache @google/generative-ai@https://registry.npmjs.org/@google/generative-ai/-/generative-ai-0.24.1.tgz 0ms (cache hit)
+708 http cache clsx@https://registry.npmjs.org/clsx/-/clsx-2.1.1.tgz 0ms (cache hit)
+709 http cache mdast-util-mdx-jsx@https://registry.npmjs.org/mdast-util-mdx-jsx/-/mdast-util-mdx-jsx-3.2.0.tgz 0ms (cache hit)
+710 http cache @types/unist@https://registry.npmjs.org/@types/unist/-/unist-2.0.11.tgz 0ms (cache hit)
+711 http cache mdast-util-mdx-expression@https://registry.npmjs.org/mdast-util-mdx-expression/-/mdast-util-mdx-expression-2.0.1.tgz 0ms (cache hit)
+712 silly tarball no local data for unist-util-visit-parents@https://registry.npmjs.org/unist-util-visit-parents/-/unist-util-visit-parents-6.0.2.tgz. Extracting by manifest.
+713 silly tarball no local data for trough@https://registry.npmjs.org/trough/-/trough-2.2.0.tgz. Extracting by manifest.
+714 silly tarball no local data for bail@https://registry.npmjs.org/bail/-/bail-2.0.2.tgz. Extracting by manifest.
+715 silly tarball no local data for inline-style-parser@https://registry.npmjs.org/inline-style-parser/-/inline-style-parser-0.2.7.tgz. Extracting by manifest.
+716 silly tarball no local data for is-plain-obj@https://registry.npmjs.org/is-plain-obj/-/is-plain-obj-4.1.0.tgz. Extracting by manifest.
+717 silly tarball no local data for extend@https://registry.npmjs.org/extend/-/extend-3.0.2.tgz. Extracting by manifest.
+718 silly tarball no local data for character-entities-html4@https://registry.npmjs.org/character-entities-html4/-/character-entities-html4-2.1.0.tgz. Extracting by manifest.
+719 silly tarball no local data for is-alphabetical@https://registry.npmjs.org/is-alphabetical/-/is-alphabetical-2.0.1.tgz. Extracting by manifest.
+720 silly tarball no local data for is-hexadecimal@https://registry.npmjs.org/is-hexadecimal/-/is-hexadecimal-2.0.1.tgz. Extracting by manifest.
+721 silly tarball no local data for style-to-object@https://registry.npmjs.org/style-to-object/-/style-to-object-1.0.14.tgz. Extracting by manifest.
+722 silly tarball no local data for is-decimal@https://registry.npmjs.org/is-decimal/-/is-decimal-2.0.1.tgz. Extracting by manifest.
+723 silly tarball no local data for is-alphanumerical@https://registry.npmjs.org/is-alphanumerical/-/is-alphanumerical-2.0.1.tgz. Extracting by manifest.
+724 silly tarball no local data for micromark-util-html-tag-name@https://registry.npmjs.org/micromark-util-html-tag-name/-/micromark-util-html-tag-name-2.0.1.tgz. Extracting by manifest.
+725 silly tarball no local data for micromark-factory-whitespace@https://registry.npmjs.org/micromark-factory-whitespace/-/micromark-factory-whitespace-2.0.1.tgz. Extracting by manifest.
+726 silly tarball no local data for character-entities-legacy@https://registry.npmjs.org/character-entities-legacy/-/character-entities-legacy-3.0.0.tgz. Extracting by manifest.
+727 silly tarball no local data for character-reference-invalid@https://registry.npmjs.org/character-reference-invalid/-/character-reference-invalid-2.0.1.tgz. Extracting by manifest.
+728 silly tarball no local data for micromark-factory-title@https://registry.npmjs.org/micromark-factory-title/-/micromark-factory-title-2.0.1.tgz. Extracting by manifest.
+729 silly tarball no local data for micromark-factory-label@https://registry.npmjs.org/micromark-factory-label/-/micromark-factory-label-2.0.1.tgz. Extracting by manifest.
+730 silly tarball no local data for micromark-util-subtokenize@https://registry.npmjs.org/micromark-util-subtokenize/-/micromark-util-subtokenize-2.1.0.tgz. Extracting by manifest.
+731 silly tarball no local data for @types/ms@https://registry.npmjs.org/@types/ms/-/ms-2.1.0.tgz. Extracting by manifest.
+732 silly tarball no local data for micromark-factory-destination@https://registry.npmjs.org/micromark-factory-destination/-/micromark-factory-destination-2.0.1.tgz. Extracting by manifest.
+733 silly tarball no local data for micromark-util-resolve-all@https://registry.npmjs.org/micromark-util-resolve-all/-/micromark-util-resolve-all-2.0.1.tgz. Extracting by manifest.
+734 silly tarball no local data for micromark-util-encode@https://registry.npmjs.org/micromark-util-encode/-/micromark-util-encode-2.0.1.tgz. Extracting by manifest.
+735 silly tarball no local data for micromark-factory-space@https://registry.npmjs.org/micromark-factory-space/-/micromark-factory-space-2.0.1.tgz. Extracting by manifest.
+736 silly tarball no local data for micromark-util-character@https://registry.npmjs.org/micromark-util-character/-/micromark-util-character-2.1.1.tgz. Extracting by manifest.
+737 silly tarball no local data for micromark-util-chunked@https://registry.npmjs.org/micromark-util-chunked/-/micromark-util-chunked-2.0.1.tgz. Extracting by manifest.
+738 silly tarball no local data for @types/debug@https://registry.npmjs.org/@types/debug/-/debug-4.1.12.tgz. Extracting by manifest.
+739 silly tarball no local data for micromark-util-combine-extensions@https://registry.npmjs.org/micromark-util-combine-extensions/-/micromark-util-combine-extensions-2.0.1.tgz. Extracting by manifest.
+740 silly tarball no local data for micromark-core-commonmark@https://registry.npmjs.org/micromark-core-commonmark/-/micromark-core-commonmark-2.0.3.tgz. Extracting by manifest.
+741 silly tarball no local data for zwitch@https://registry.npmjs.org/zwitch/-/zwitch-2.0.4.tgz. Extracting by manifest.
+742 silly tarball no local data for unist-util-is@https://registry.npmjs.org/unist-util-is/-/unist-util-is-6.0.1.tgz. Extracting by manifest.
+743 silly tarball no local data for trim-lines@https://registry.npmjs.org/trim-lines/-/trim-lines-3.0.1.tgz. Extracting by manifest.
+744 silly tarball no local data for @ungap/structured-clone@https://registry.npmjs.org/@ungap/structured-clone/-/structured-clone-1.3.0.tgz. Extracting by manifest.
+745 silly tarball no local data for mdast-util-phrasing@https://registry.npmjs.org/mdast-util-phrasing/-/mdast-util-phrasing-4.1.0.tgz. Extracting by manifest.
+746 silly tarball no local data for longest-streak@https://registry.npmjs.org/longest-streak/-/longest-streak-3.1.0.tgz. Extracting by manifest.
+747 silly tarball no local data for micromark-util-classify-character@https://registry.npmjs.org/micromark-util-classify-character/-/micromark-util-classify-character-2.0.1.tgz. Extracting by manifest.
+748 silly tarball no local data for micromark-util-sanitize-uri@https://registry.npmjs.org/micromark-util-sanitize-uri/-/micromark-util-sanitize-uri-2.0.1.tgz. Extracting by manifest.
+749 silly tarball no local data for ccount@https://registry.npmjs.org/ccount/-/ccount-2.0.1.tgz. Extracting by manifest.
+750 silly tarball no local data for stringify-entities@https://registry.npmjs.org/stringify-entities/-/stringify-entities-4.0.4.tgz. Extracting by manifest.
+751 silly tarball no local data for character-entities@https://registry.npmjs.org/character-entities/-/character-entities-2.0.2.tgz. Extracting by manifest.
+752 silly tarball no local data for unist-util-stringify-position@https://registry.npmjs.org/unist-util-stringify-position/-/unist-util-stringify-position-4.0.0.tgz. Extracting by manifest.
+753 silly tarball no local data for parse-entities@https://registry.npmjs.org/parse-entities/-/parse-entities-4.0.2.tgz. Extracting by manifest.
+754 silly tarball no local data for micromark-util-types@https://registry.npmjs.org/micromark-util-types/-/micromark-util-types-2.0.2.tgz. Extracting by manifest.
+755 silly tarball no local data for micromark-util-normalize-identifier@https://registry.npmjs.org/micromark-util-normalize-identifier/-/micromark-util-normalize-identifier-2.0.1.tgz. Extracting by manifest.
+756 silly tarball no local data for micromark-util-decode-string@https://registry.npmjs.org/micromark-util-decode-string/-/micromark-util-decode-string-2.0.1.tgz. Extracting by manifest.
+757 silly tarball no local data for micromark-util-decode-numeric-character-reference@https://registry.npmjs.org/micromark-util-decode-numeric-character-reference/-/micromark-util-decode-numeric-character-reference-2.0.2.tgz. Extracting by manifest.
+758 silly tarball no local data for micromark-util-symbol@https://registry.npmjs.org/micromark-util-symbol/-/micromark-util-symbol-2.0.1.tgz. Extracting by manifest.
+759 silly tarball no local data for micromark@https://registry.npmjs.org/micromark/-/micromark-4.0.2.tgz. Extracting by manifest.
+760 silly tarball no local data for mdast-util-to-markdown@https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-2.1.2.tgz. Extracting by manifest.
+761 silly tarball no local data for decode-named-character-reference@https://registry.npmjs.org/decode-named-character-reference/-/decode-named-character-reference-1.2.0.tgz. Extracting by manifest.
+762 silly tarball no local data for mdast-util-to-string@https://registry.npmjs.org/mdast-util-to-string/-/mdast-util-to-string-4.0.0.tgz. Extracting by manifest.
+763 silly tarball no local data for @types/estree-jsx@https://registry.npmjs.org/@types/estree-jsx/-/estree-jsx-1.0.5.tgz. Extracting by manifest.
+764 silly tarball no local data for vfile-message@https://registry.npmjs.org/vfile-message/-/vfile-message-4.0.3.tgz. Extracting by manifest.
+765 silly tarball no local data for unist-util-position@https://registry.npmjs.org/unist-util-position/-/unist-util-position-5.0.0.tgz. Extracting by manifest.
+766 silly tarball no local data for mdast-util-mdxjs-esm@https://registry.npmjs.org/mdast-util-mdxjs-esm/-/mdast-util-mdxjs-esm-2.0.1.tgz. Extracting by manifest.
+767 silly tarball no local data for hast-util-whitespace@https://registry.npmjs.org/hast-util-whitespace/-/hast-util-whitespace-3.0.0.tgz. Extracting by manifest.
+768 silly tarball no local data for mdast-util-from-markdown@https://registry.npmjs.org/mdast-util-from-markdown/-/mdast-util-from-markdown-2.0.2.tgz. Extracting by manifest.
+769 silly tarball no local data for space-separated-tokens@https://registry.npmjs.org/space-separated-tokens/-/space-separated-tokens-2.0.2.tgz. Extracting by manifest.
+770 silly tarball no local data for style-to-js@https://registry.npmjs.org/style-to-js/-/style-to-js-1.1.21.tgz. Extracting by manifest.
+771 silly tarball no local data for property-information@https://registry.npmjs.org/property-information/-/property-information-7.1.0.tgz. Extracting by manifest.
+772 silly tarball no local data for dequal@https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz. Extracting by manifest.
+773 silly tarball no local data for estree-util-is-identifier-name@https://registry.npmjs.org/estree-util-is-identifier-name/-/estree-util-is-identifier-name-3.0.0.tgz. Extracting by manifest.
+774 silly tarball no local data for comma-separated-tokens@https://registry.npmjs.org/comma-separated-tokens/-/comma-separated-tokens-2.0.3.tgz. Extracting by manifest.
+775 silly tarball no local data for @types/unist@https://registry.npmjs.org/@types/unist/-/unist-3.0.3.tgz. Extracting by manifest.
+776 silly tarball no local data for vfile@https://registry.npmjs.org/vfile/-/vfile-6.0.3.tgz. Extracting by manifest.
+777 silly tarball no local data for unified@https://registry.npmjs.org/unified/-/unified-11.0.5.tgz. Extracting by manifest.
+778 silly tarball no local data for remark-rehype@https://registry.npmjs.org/remark-rehype/-/remark-rehype-11.1.2.tgz. Extracting by manifest.
+779 silly tarball no local data for unist-util-visit@https://registry.npmjs.org/unist-util-visit/-/unist-util-visit-5.0.0.tgz. Extracting by manifest.
+780 silly tarball no local data for remark-parse@https://registry.npmjs.org/remark-parse/-/remark-parse-11.0.0.tgz. Extracting by manifest.
+781 silly tarball no local data for mdast-util-to-hast@https://registry.npmjs.org/mdast-util-to-hast/-/mdast-util-to-hast-13.2.1.tgz. Extracting by manifest.
+782 silly tarball no local data for html-url-attributes@https://registry.npmjs.org/html-url-attributes/-/html-url-attributes-3.0.1.tgz. Extracting by manifest.
+783 silly tarball no local data for hast-util-to-jsx-runtime@https://registry.npmjs.org/hast-util-to-jsx-runtime/-/hast-util-to-jsx-runtime-2.3.6.tgz. Extracting by manifest.
+784 silly tarball no local data for @types/mdast@https://registry.npmjs.org/@types/mdast/-/mdast-4.0.4.tgz. Extracting by manifest.
+785 silly tarball no local data for devlop@https://registry.npmjs.org/devlop/-/devlop-1.1.0.tgz. Extracting by manifest.
+786 silly tarball no local data for zustand@https://registry.npmjs.org/zustand/-/zustand-5.0.9.tgz. Extracting by manifest.
+787 silly tarball no local data for @types/hast@https://registry.npmjs.org/@types/hast/-/hast-3.0.4.tgz. Extracting by manifest.
+788 silly tarball no local data for react-markdown@https://registry.npmjs.org/react-markdown/-/react-markdown-10.1.0.tgz. Extracting by manifest.
+789 silly tarball no local data for tailwind-merge@https://registry.npmjs.org/tailwind-merge/-/tailwind-merge-3.4.0.tgz. Extracting by manifest.
+790 silly tarball no local data for lucide-react@https://registry.npmjs.org/lucide-react/-/lucide-react-0.561.0.tgz. Extracting by manifest.
+791 silly tarball no local data for @google/generative-ai@https://registry.npmjs.org/@google/generative-ai/-/generative-ai-0.24.1.tgz. Extracting by manifest.
+792 silly tarball no local data for clsx@https://registry.npmjs.org/clsx/-/clsx-2.1.1.tgz. Extracting by manifest.
+793 silly tarball no local data for mdast-util-mdx-jsx@https://registry.npmjs.org/mdast-util-mdx-jsx/-/mdast-util-mdx-jsx-3.2.0.tgz. Extracting by manifest.
+794 silly tarball no local data for @types/unist@https://registry.npmjs.org/@types/unist/-/unist-2.0.11.tgz. Extracting by manifest.
+795 silly tarball no local data for mdast-util-mdx-expression@https://registry.npmjs.org/mdast-util-mdx-expression/-/mdast-util-mdx-expression-2.0.1.tgz. Extracting by manifest.
+796 http fetch GET 200 https://registry.npmjs.org/is-plain-obj/-/is-plain-obj-4.1.0.tgz 63ms (cache miss)
+797 http fetch GET 200 https://registry.npmjs.org/is-alphabetical/-/is-alphabetical-2.0.1.tgz 66ms (cache miss)
+798 http fetch GET 200 https://registry.npmjs.org/inline-style-parser/-/inline-style-parser-0.2.7.tgz 67ms (cache miss)
+799 http fetch GET 200 https://registry.npmjs.org/bail/-/bail-2.0.2.tgz 68ms (cache miss)
+800 http fetch GET 200 https://registry.npmjs.org/extend/-/extend-3.0.2.tgz 68ms (cache miss)
+801 http fetch GET 200 https://registry.npmjs.org/unist-util-visit-parents/-/unist-util-visit-parents-6.0.2.tgz 69ms (cache miss)
+802 http fetch GET 200 https://registry.npmjs.org/trough/-/trough-2.2.0.tgz 71ms (cache miss)
+803 http fetch GET 200 https://registry.npmjs.org/character-entities-html4/-/character-entities-html4-2.1.0.tgz 81ms (cache miss)
+804 http fetch GET 200 https://registry.npmjs.org/character-entities-legacy/-/character-entities-legacy-3.0.0.tgz 85ms (cache miss)
+805 http fetch GET 200 https://registry.npmjs.org/character-reference-invalid/-/character-reference-invalid-2.0.1.tgz 97ms (cache miss)
+806 http fetch GET 200 https://registry.npmjs.org/micromark-factory-label/-/micromark-factory-label-2.0.1.tgz 98ms (cache miss)
+807 http fetch GET 200 https://registry.npmjs.org/micromark-util-subtokenize/-/micromark-util-subtokenize-2.1.0.tgz 99ms (cache miss)
+808 http fetch GET 200 https://registry.npmjs.org/micromark-factory-whitespace/-/micromark-factory-whitespace-2.0.1.tgz 101ms (cache miss)
+809 http fetch GET 200 https://registry.npmjs.org/micromark-factory-title/-/micromark-factory-title-2.0.1.tgz 103ms (cache miss)
+810 http fetch GET 200 https://registry.npmjs.org/is-hexadecimal/-/is-hexadecimal-2.0.1.tgz 104ms (cache miss)
+811 http fetch GET 200 https://registry.npmjs.org/micromark-factory-destination/-/micromark-factory-destination-2.0.1.tgz 107ms (cache miss)
+812 http fetch GET 200 https://registry.npmjs.org/@types/ms/-/ms-2.1.0.tgz 107ms (cache miss)
+813 http fetch GET 200 https://registry.npmjs.org/style-to-object/-/style-to-object-1.0.14.tgz 114ms (cache miss)
+814 http fetch GET 200 https://registry.npmjs.org/is-alphanumerical/-/is-alphanumerical-2.0.1.tgz 152ms (cache miss)
+815 http fetch GET 200 https://registry.npmjs.org/is-decimal/-/is-decimal-2.0.1.tgz 153ms (cache miss)
+816 http fetch GET 200 https://registry.npmjs.org/micromark-factory-space/-/micromark-factory-space-2.0.1.tgz 152ms (cache miss)
+817 http fetch GET 200 https://registry.npmjs.org/micromark-util-chunked/-/micromark-util-chunked-2.0.1.tgz 152ms (cache miss)
+818 http fetch GET 200 https://registry.npmjs.org/@types/debug/-/debug-4.1.12.tgz 152ms (cache miss)
+819 http fetch GET 200 https://registry.npmjs.org/micromark-util-html-tag-name/-/micromark-util-html-tag-name-2.0.1.tgz 154ms (cache miss)
+820 http fetch GET 200 https://registry.npmjs.org/micromark-util-combine-extensions/-/micromark-util-combine-extensions-2.0.1.tgz 155ms (cache miss)
+821 http fetch GET 200 https://registry.npmjs.org/unist-util-is/-/unist-util-is-6.0.1.tgz 155ms (cache miss)
+822 http fetch GET 200 https://registry.npmjs.org/zwitch/-/zwitch-2.0.4.tgz 155ms (cache miss)
+823 http fetch GET 200 https://registry.npmjs.org/micromark-util-resolve-all/-/micromark-util-resolve-all-2.0.1.tgz 156ms (cache miss)
+824 http fetch GET 200 https://registry.npmjs.org/micromark-util-character/-/micromark-util-character-2.1.1.tgz 159ms (cache miss)
+825 http fetch GET 200 https://registry.npmjs.org/micromark-util-encode/-/micromark-util-encode-2.0.1.tgz 171ms (cache miss)
+826 http fetch GET 200 https://registry.npmjs.org/micromark-core-commonmark/-/micromark-core-commonmark-2.0.3.tgz 174ms (cache miss)
+827 http fetch GET 200 https://registry.npmjs.org/mdast-util-phrasing/-/mdast-util-phrasing-4.1.0.tgz 185ms (cache miss)
+828 http fetch GET 200 https://registry.npmjs.org/ccount/-/ccount-2.0.1.tgz 185ms (cache miss)
+829 http fetch GET 200 https://registry.npmjs.org/trim-lines/-/trim-lines-3.0.1.tgz 186ms (cache miss)
+830 http fetch GET 200 https://registry.npmjs.org/micromark-util-classify-character/-/micromark-util-classify-character-2.0.1.tgz 191ms (cache miss)
+831 http fetch GET 200 https://registry.npmjs.org/parse-entities/-/parse-entities-4.0.2.tgz 191ms (cache miss)
+832 http fetch GET 200 https://registry.npmjs.org/unist-util-stringify-position/-/unist-util-stringify-position-4.0.0.tgz 191ms (cache miss)
+833 http fetch GET 200 https://registry.npmjs.org/micromark-util-sanitize-uri/-/micromark-util-sanitize-uri-2.0.1.tgz 194ms (cache miss)
+834 http fetch GET 200 https://registry.npmjs.org/stringify-entities/-/stringify-entities-4.0.4.tgz 198ms (cache miss)
+835 http fetch GET 200 https://registry.npmjs.org/@ungap/structured-clone/-/structured-clone-1.3.0.tgz 200ms (cache miss)
+836 http fetch GET 200 https://registry.npmjs.org/micromark-util-types/-/micromark-util-types-2.0.2.tgz 204ms (cache miss)
+837 http fetch GET 200 https://registry.npmjs.org/character-entities/-/character-entities-2.0.2.tgz 205ms (cache miss)
+838 http fetch GET 200 https://registry.npmjs.org/longest-streak/-/longest-streak-3.1.0.tgz 205ms (cache miss)
+839 http fetch GET 200 https://registry.npmjs.org/micromark-util-normalize-identifier/-/micromark-util-normalize-identifier-2.0.1.tgz 208ms (cache miss)
+840 http fetch GET 200 https://registry.npmjs.org/micromark-util-decode-string/-/micromark-util-decode-string-2.0.1.tgz 211ms (cache miss)
+841 http fetch GET 200 https://registry.npmjs.org/micromark-util-decode-numeric-character-reference/-/micromark-util-decode-numeric-character-reference-2.0.2.tgz 216ms (cache miss)
+842 http fetch GET 200 https://registry.npmjs.org/micromark-util-symbol/-/micromark-util-symbol-2.0.1.tgz 216ms (cache miss)
+843 http fetch GET 200 https://registry.npmjs.org/decode-named-character-reference/-/decode-named-character-reference-1.2.0.tgz 230ms (cache miss)
+844 http fetch GET 200 https://registry.npmjs.org/vfile-message/-/vfile-message-4.0.3.tgz 235ms (cache miss)
+845 http fetch GET 200 https://registry.npmjs.org/micromark/-/micromark-4.0.2.tgz 237ms (cache miss)
+846 http fetch GET 200 https://registry.npmjs.org/mdast-util-mdxjs-esm/-/mdast-util-mdxjs-esm-2.0.1.tgz 240ms (cache miss)
+847 http fetch GET 200 https://registry.npmjs.org/@types/estree-jsx/-/estree-jsx-1.0.5.tgz 241ms (cache miss)
+848 http fetch GET 200 https://registry.npmjs.org/unist-util-position/-/unist-util-position-5.0.0.tgz 246ms (cache miss)
+849 http fetch GET 200 https://registry.npmjs.org/space-separated-tokens/-/space-separated-tokens-2.0.2.tgz 253ms (cache miss)
+850 http fetch GET 200 https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz 253ms (cache miss)
+851 http fetch GET 200 https://registry.npmjs.org/style-to-js/-/style-to-js-1.1.21.tgz 254ms (cache miss)
+852 http fetch GET 200 https://registry.npmjs.org/mdast-util-to-markdown/-/mdast-util-to-markdown-2.1.2.tgz 255ms (cache miss)
+853 http fetch GET 200 https://registry.npmjs.org/mdast-util-from-markdown/-/mdast-util-from-markdown-2.0.2.tgz 261ms (cache miss)
+854 http fetch GET 200 https://registry.npmjs.org/estree-util-is-identifier-name/-/estree-util-is-identifier-name-3.0.0.tgz 262ms (cache miss)
+855 http fetch GET 200 https://registry.npmjs.org/hast-util-whitespace/-/hast-util-whitespace-3.0.0.tgz 262ms (cache miss)
+856 http fetch GET 200 https://registry.npmjs.org/mdast-util-to-string/-/mdast-util-to-string-4.0.0.tgz 266ms (cache miss)
+857 http fetch GET 200 https://registry.npmjs.org/vfile/-/vfile-6.0.3.tgz 272ms (cache miss)
+858 http fetch GET 200 https://registry.npmjs.org/property-information/-/property-information-7.1.0.tgz 277ms (cache miss)
+859 http fetch GET 200 https://registry.npmjs.org/@types/unist/-/unist-3.0.3.tgz 278ms (cache miss)
+860 http fetch GET 200 https://registry.npmjs.org/remark-rehype/-/remark-rehype-11.1.2.tgz 286ms (cache miss)
+861 http fetch GET 200 https://registry.npmjs.org/remark-parse/-/remark-parse-11.0.0.tgz 286ms (cache miss)
+862 http fetch GET 200 https://registry.npmjs.org/comma-separated-tokens/-/comma-separated-tokens-2.0.3.tgz 295ms (cache miss)
+863 http fetch GET 200 https://registry.npmjs.org/html-url-attributes/-/html-url-attributes-3.0.1.tgz 294ms (cache miss)
+864 http fetch GET 200 https://registry.npmjs.org/unist-util-visit/-/unist-util-visit-5.0.0.tgz 295ms (cache miss)
+865 http fetch GET 200 https://registry.npmjs.org/react-markdown/-/react-markdown-10.1.0.tgz 304ms (cache miss)
+866 http fetch GET 200 https://registry.npmjs.org/unified/-/unified-11.0.5.tgz 308ms (cache miss)
+867 http fetch GET 200 https://registry.npmjs.org/@types/hast/-/hast-3.0.4.tgz 311ms (cache miss)
+868 http fetch GET 200 https://registry.npmjs.org/devlop/-/devlop-1.1.0.tgz 315ms (cache miss)
+869 http fetch GET 200 https://registry.npmjs.org/mdast-util-to-hast/-/mdast-util-to-hast-13.2.1.tgz 316ms (cache miss)
+870 http fetch GET 200 https://registry.npmjs.org/zustand/-/zustand-5.0.9.tgz 318ms (cache miss)
+871 http fetch GET 200 https://registry.npmjs.org/@types/mdast/-/mdast-4.0.4.tgz 319ms (cache miss)
+872 http fetch GET 200 https://registry.npmjs.org/hast-util-to-jsx-runtime/-/hast-util-to-jsx-runtime-2.3.6.tgz 321ms (cache miss)
+873 http fetch GET 200 https://registry.npmjs.org/mdast-util-mdx-expression/-/mdast-util-mdx-expression-2.0.1.tgz 332ms (cache miss)
+874 http fetch GET 200 https://registry.npmjs.org/tailwind-merge/-/tailwind-merge-3.4.0.tgz 337ms (cache miss)
+875 http fetch GET 200 https://registry.npmjs.org/clsx/-/clsx-2.1.1.tgz 342ms (cache miss)
+876 http fetch GET 200 https://registry.npmjs.org/mdast-util-mdx-jsx/-/mdast-util-mdx-jsx-3.2.0.tgz 342ms (cache miss)
+877 http fetch GET 200 https://registry.npmjs.org/@types/unist/-/unist-2.0.11.tgz 375ms (cache miss)
+878 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 421ms
+879 silly audit report {}
+880 http fetch GET 200 https://registry.npmjs.org/@google/generative-ai/-/generative-ai-0.24.1.tgz 419ms (cache miss)
+881 http fetch GET 200 https://registry.npmjs.org/lucide-react/-/lucide-react-0.561.0.tgz 9767ms (cache miss)
+882 silly ADD node_modules/unist-util-visit-parents
+883 silly ADD node_modules/trough
+884 silly ADD node_modules/is-plain-obj
+885 silly ADD node_modules/extend
+886 silly ADD node_modules/bail
+887 silly ADD node_modules/inline-style-parser
+888 silly ADD node_modules/style-to-object
+889 silly ADD node_modules/character-entities-html4
+890 silly ADD node_modules/is-alphabetical
+891 silly ADD node_modules/is-hexadecimal
+892 silly ADD node_modules/is-decimal
+893 silly ADD node_modules/is-alphanumerical
+894 silly ADD node_modules/character-reference-invalid
+895 silly ADD node_modules/character-entities-legacy
+896 silly ADD node_modules/micromark-util-html-tag-name
+897 silly ADD node_modules/micromark-factory-whitespace
+898 silly ADD node_modules/micromark-factory-title
+899 silly ADD node_modules/micromark-factory-label
+900 silly ADD node_modules/micromark-factory-destination
+901 silly ADD node_modules/@types/ms
+902 silly ADD node_modules/micromark-util-subtokenize
+903 silly ADD node_modules/micromark-util-resolve-all
+904 silly ADD node_modules/micromark-util-encode
+905 silly ADD node_modules/micromark-util-combine-extensions
+906 silly ADD node_modules/micromark-util-chunked
+907 silly ADD node_modules/micromark-util-character
+908 silly ADD node_modules/micromark-factory-space
+909 silly ADD node_modules/micromark-core-commonmark
+910 silly ADD node_modules/@types/debug
+911 silly ADD node_modules/unist-util-is
+912 silly ADD node_modules/zwitch
+913 silly ADD node_modules/micromark-util-classify-character
+914 silly ADD node_modules/mdast-util-phrasing
+915 silly ADD node_modules/longest-streak
+916 silly ADD node_modules/trim-lines
+917 silly ADD node_modules/micromark-util-sanitize-uri
+918 silly ADD node_modules/@ungap/structured-clone
+919 silly ADD node_modules/stringify-entities
+920 silly ADD node_modules/parse-entities
+921 silly ADD node_modules/parse-entities/node_modules/@types/unist
+922 silly ADD node_modules/ccount
+923 silly ADD node_modules/character-entities
+924 silly ADD node_modules/unist-util-stringify-position
+925 silly ADD node_modules/micromark-util-types
+926 silly ADD node_modules/micromark-util-symbol
+927 silly ADD node_modules/micromark-util-normalize-identifier
+928 silly ADD node_modules/micromark-util-decode-string
+929 silly ADD node_modules/micromark-util-decode-numeric-character-reference
+930 silly ADD node_modules/micromark
+931 silly ADD node_modules/mdast-util-to-string
+932 silly ADD node_modules/decode-named-character-reference
+933 silly ADD node_modules/mdast-util-to-markdown
+934 silly ADD node_modules/mdast-util-from-markdown
+935 silly ADD node_modules/@types/estree-jsx
+936 silly ADD node_modules/vfile-message
+937 silly ADD node_modules/unist-util-position
+938 silly ADD node_modules/style-to-js
+939 silly ADD node_modules/space-separated-tokens
+940 silly ADD node_modules/property-information
+941 silly ADD node_modules/mdast-util-mdxjs-esm
+942 silly ADD node_modules/mdast-util-mdx-jsx
+943 silly ADD node_modules/mdast-util-mdx-expression
+944 silly ADD node_modules/hast-util-whitespace
+945 silly ADD node_modules/estree-util-is-identifier-name
+946 silly ADD node_modules/comma-separated-tokens
+947 silly ADD node_modules/dequal
+948 silly ADD node_modules/@types/unist
+949 silly ADD node_modules/vfile
+950 silly ADD node_modules/unist-util-visit
+951 silly ADD node_modules/unified
+952 silly ADD node_modules/remark-rehype
+953 silly ADD node_modules/remark-parse
+954 silly ADD node_modules/mdast-util-to-hast
+955 silly ADD node_modules/html-url-attributes
+956 silly ADD node_modules/hast-util-to-jsx-runtime
+957 silly ADD node_modules/devlop
+958 silly ADD node_modules/@types/mdast
+959 silly ADD node_modules/@types/hast
+960 silly ADD node_modules/zustand
+961 silly ADD node_modules/tailwind-merge
+962 silly ADD node_modules/react-markdown
+963 silly ADD node_modules/lucide-react
+964 silly ADD node_modules/clsx
+965 silly ADD node_modules/@google/generative-ai
+966 silly ADD
+967 silly ADD
+968 silly ADD
+969 silly ADD
+970 silly ADD
+971 silly ADD
+972 silly ADD
+973 silly ADD
+974 silly ADD
+975 silly ADD
+976 silly ADD
+977 silly ADD
+978 silly ADD
+979 silly ADD
+980 silly ADD
+981 silly ADD
+982 silly ADD
+983 silly ADD
+984 silly ADD
+985 silly ADD
+986 silly ADD
+987 silly ADD
+988 silly ADD
+989 silly ADD
+990 silly ADD
+991 silly ADD
+992 silly ADD
+993 silly ADD
+994 silly ADD
+995 silly ADD
+996 silly ADD
+997 silly ADD
+998 silly ADD
+999 silly ADD
+1000 silly ADD
+1001 silly ADD
+1002 silly ADD
+1003 silly ADD
+1004 silly ADD
+1005 silly ADD
+1006 silly ADD
+1007 silly ADD
+1008 silly ADD
+1009 silly ADD
+1010 silly ADD
+1011 silly ADD
+1012 silly ADD
+1013 silly ADD
+1014 silly ADD
+1015 silly ADD
+1016 silly ADD
+1017 silly ADD
+1018 silly ADD
+1019 silly ADD
+1020 silly ADD
+1021 silly ADD
+1022 silly ADD
+1023 silly ADD
+1024 silly ADD
+1025 silly ADD
+1026 silly ADD
+1027 silly ADD
+1028 silly ADD
+1029 silly ADD
+1030 silly ADD
+1031 silly ADD
+1032 silly ADD
+1033 silly ADD
+1034 verbose cwd /Users/rodrigo/Documents/PM Copilot prototype
+1035 verbose os Darwin 21.3.0
+1036 verbose node v22.14.0
+1037 verbose npm  v10.9.2
+1038 verbose exit 0
+1039 info ok
